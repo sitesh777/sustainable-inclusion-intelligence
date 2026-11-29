@@ -1,0 +1,14 @@
+.git
+.venv
+**/.venv
+**/node_modules
+**/.next
+**/__pycache__
+data/raw
+data/processed
+models
+notebooks
+reports
+frontend
+*.log
+.env*

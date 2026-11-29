@@ -1,0 +1,16 @@
+indicator,description,rows,countries,first_year,last_year,valid_numeric_values,missing_numeric_values,minimum,maximum
+fin14,% firms w/ a bank loan,6131,127,2006.0,2024.0,6103,28,0.0,100.0000076
+fin23,% firms fully credit constrained,6130,127,2006.0,2024.0,2939,3191,0.0,94.68350983
+fin24,% firms partially credit constrained,6130,127,2006.0,2024.0,2939,3191,0.0,94.16944885
+fin16,% firms identifying access to finance as a major+ constraint,6131,127,2006.0,2024.0,6130,1,0.0,100.0000076
+fin21,% firms whose recent loan application was rejected,6131,127,2006.0,2024.0,3928,2203,0.0,100.0000076
+fin20,% firms not needing a loan,6131,127,2006.0,2024.0,6103,28,0.0,100.0000076
+fin12,% firms using banks to finance investments,6131,127,2006.0,2024.0,6112,19,0.0,100.0
+fin13,% firms using banks to finance working capital,6131,127,2006.0,2024.0,5661,470,0.0,100.0
+in25,% firms monitoring own CO2 emissions over last 3 years,6130,127,2006.0,2024.0,959,5171,0.0,85.30115509
+in26,% firms adopting energy management measures over last 3 years,6130,127,2006.0,2024.0,925,5205,0.0,100.0
+bready_in9,% firms owning or sharing  a generator,6131,127,2006.0,2024.0,5985,146,0.0,100.0000076
+bready_in18,% firms experiencing water insufficiencies,6130,127,2006.0,2024.0,996,5134,0.0,100.0000076
+in19,No. of water shortages in a month,6130,127,2006.0,2024.0,722,5408,0.0,90.0
+in20,"Duration, hours, of a typical water shortage",6130,127,2006.0,2024.0,702,5428,1.0,63.73182678
+in24,% firms experiencing damage of assets due to extreme weather,6130,127,2006.0,2024.0,959,5171,0.0,64.9216156

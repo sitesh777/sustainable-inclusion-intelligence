@@ -1,0 +1,49 @@
+source,variable,description,data_level,intended_role,limitations_and_notes
+Global Findex,has_account,Official financial account ownership,Individual,Primary prediction target,Observed service ownership
+Global Findex,formal_savings,Formal savings at a financial institution,Individual,Prediction target,Missing responses remain missing
+Global Findex,formal_borrowing,Borrowing from a formal financial institution,Individual,Prediction target,Missing responses remain missing
+Global Findex,uses_digital_payment,Use of digital payments,Individual,Prediction target,Not equivalent to internet access
+Global Findex,age,Respondent age,Individual,Demographic feature,Check survey eligibility
+Global Findex,female,Respondent sex category,Individual,Fairness and subgroup analysis,Retain source coding
+Global Findex,educ,Education category,Individual,Demographic feature,Categorical variable
+Global Findex,inc_q,Within-economy income quintile,Individual,Socioeconomic feature,Not a globally comparable income level
+Global Findex,emp_in,Employment status,Individual,Socioeconomic feature,Preserve missingness
+Global Findex,urbanicity,Rural or urban location,Individual,Geographic feature,Use correct survey-year definition
+Global Findex,wgt,Survey respondent weight,Individual,Survey analysis,Use for weighted estimates
+Enterprise Surveys,fin14,Firms with a bank loan or line of credit,Country-survey aggregate,Business finance context,Not firm-level microdata
+Enterprise Surveys,fin16,Firms identifying access to finance as a major obstacle,Country-survey aggregate,Business finance context,Survey-specific denominator
+Enterprise Surveys,fin23,Firms fully credit constrained,Country-survey aggregate,Business credit context,Sparse coverage
+Enterprise Surveys,fin24,Firms partially credit constrained,Country-survey aggregate,Business credit context,Sparse coverage
+Enterprise Surveys,fin21,Recent loan application rejected,Country-survey aggregate,Business credit context,Not a firm-level prediction target
+Enterprise Surveys,in25,Firms monitoring CO2 emissions,Country-survey aggregate,Environmental management context,Recent and sparse coverage
+Enterprise Surveys,in26,Firms using energy-management measures,Country-survey aggregate,Resource-efficiency proxy,Recent and sparse coverage
+Enterprise Surveys,bready_in9,Firms owning or sharing a generator,Country-survey aggregate,Energy reliability context,Not a direct clean-energy measure
+Enterprise Surveys,bready_in18,Water insufficiency affecting firms,Country-survey aggregate,Business resource constraint,Sparse coverage
+Enterprise Surveys,in24,Extreme weather damage to firm assets,Country-survey aggregate,Climate exposure context,Sparse coverage
+WDI,eg.egy.prim.pp.kd,Energy intensity of primary energy,Country-year,Energy efficiency context,Preserve original units
+WDI,eg.fec.rnew.zs,Renewable energy consumption,Country-year,Green transition context,Percentage indicator
+WDI,en.ghg.co2.pc.ce.ar5,CO2 emissions per capita,Country-year,Emissions context,Check source definition and unit
+WDI,it.cel.sets.p2,Mobile cellular subscriptions per 100 people,Country-year,Digital infrastructure context,Not unique users
+WDI,it.net.user.zs,Individuals using the internet,Country-year,Digital inclusion context,Percentage indicator
+WDI,ny.gdp.pcap.cd,"GDP per capita, current US dollars",Country-year,Economic context,Nominal currency measure
+WDI,sp.rur.totl.zs,Rural population share,Country-year,Geographic context,Percentage indicator
+WDI,sp.urb.totl.in.zs,Urban population share,Country-year,Geographic context,Percentage indicator
+IMF FAS,borrowers_households,"Bank borrowers per 1,000 adults",Country-year,Household financial access,Country-level aggregate
+IMF FAS,deposit_accounts_households,"Household deposit accounts per 1,000 adults",Country-year,Financial usage,Accounts are not unique people
+IMF FAS,depositors_households,"Household depositors per 1,000 adults",Country-year,Financial access,Check aggregation definitions
+IMF FAS,loan_accounts_households,"Household loan accounts per 1,000 adults",Country-year,Financial usage,Accounts are not unique people
+IMF FAS,branches_per_100k_adults,"Branches per 100,000 adults",Country-year,Physical financial access,Deposit-taking corporations
+IMF FAS,atms_per_100k_adults,"ATMs per 100,000 adults",Country-year,Physical financial access,Infrastructure measure
+IMF FAS,active_mobile_money_per_1000,"Active mobile money accounts per 1,000 adults",Country-year,Digital financial access,Limited coverage
+IMF FAS,mobile_money_transactions_per_1000,"Mobile money transactions per 1,000 adults",Country-year,Digital financial usage,"Transaction intensity, not unique users"
+EPI 2026,EPI.new,Environmental Performance Index,Country snapshot,Overall environmental benchmark,Do not combine blindly with all components
+EPI 2026,HLT.new,Environmental Health,Country snapshot,Environmental health dimension,Score from 0 to 100
+EPI 2026,ECO.new,Ecosystem Vitality,Country snapshot,Ecosystem dimension,Score from 0 to 100
+EPI 2026,PCC.new,Climate Change,Country snapshot,Climate mitigation dimension,Not a vulnerability measure
+EPI 2026,WMG.new,Waste Management,Country snapshot,Optional environmental context,Score from 0 to 100
+EPI 2026,WRS.new,Water Resources,Country snapshot,Optional environmental context,Score from 0 to 100
+EPI 2026,AGR.new,Agriculture,Country snapshot,Optional environmental context,Score from 0 to 100
+EPI 2026,AIR.new,Air Quality,Country snapshot,Optional environmental context,Score from 0 to 100
+ND-GAIN 2026,nd_gain,Overall ND-GAIN index,Country-year,Climate adaptation context,0–100 scale
+ND-GAIN 2026,vulnerability,Climate vulnerability component,Country-year,Climate vulnerability,Higher means more vulnerable; 0–1 scale
+ND-GAIN 2026,readiness,Adaptation readiness component,Country-year,Adaptive capacity,Higher means greater readiness; 0–1 scale

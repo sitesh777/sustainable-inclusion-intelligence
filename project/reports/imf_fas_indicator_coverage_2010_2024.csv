@@ -1,0 +1,32 @@
+INDICATOR,reported_observations,countries,first_year,last_year,units
+Institutions,12028,193,2010,2024,Number
+Outstanding loans,21509,192,2010,2024,"Domestic currency, Percent"
+Outstanding deposits,17449,192,2010,2024,"Domestic currency, Percent"
+Automated teller machines (ATMs),7888,191,2010,2024,Number
+Branches excluding headquarters,16120,190,2010,2024,Number
+Deposit accounts,11611,160,2010,2024,"Number, Percent"
+Debit cards,3807,157,2010,2024,Number
+Loan accounts,14478,157,2010,2024,"Number, Percent"
+Credit cards,3474,143,2010,2024,Number
+Borrowers,13536,141,2010,2024,"Number, Percent"
+Depositors,9079,123,2010,2024,"Number, Percent"
+Non-life insurance technical reserves,1533,117,2010,2024,Domestic currency
+Life insurance and annuities entitlements,1514,117,2010,2024,Domestic currency
+"Technical Reserves, Liabilities",1561,116,2010,2024,Domestic currency
+Mobile and internet banking transactions (during the reference year),4042,115,2010,2024,"Domestic currency, Number, Percent"
+Branches,1129,92,2010,2024,Number
+Life insurance policies,2118,89,2010,2024,Number
+Mobile money transactions (during the reference year),1514,88,2010,2024,Number
+Non-life insurance policies,1986,87,2010,2024,Number
+Registered mobile money accounts,1452,82,2010,2024,Number
+Value of mobile money transactions (during the reference year),1412,82,2010,2024,"Domestic currency, Percent"
+Insurance policies,928,78,2010,2024,Number
+Active mobile money accounts,1164,72,2010,2024,Number
+Registered mobile money agent outlets,1833,72,2010,2024,Number
+Average number of mobile money transactions per active mobile money account,561,70,2010,2024,Number
+Non-branch retail agent outlets,1851,67,2010,2024,Number
+Active mobile money agent outlets,1521,63,2010,2024,Number
+Outstanding balances on active mobile money accounts,822,52,2010,2024,"Domestic currency, Percent"
+Life insurance policy holders,481,50,2010,2024,Number
+Non-life insurance policy holders,453,48,2010,2024,Number
+Insurance policy holders,405,43,2010,2024,Number

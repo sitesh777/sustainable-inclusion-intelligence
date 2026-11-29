@@ -1,0 +1,64 @@
+Type,TLA,Component
+EPI,EPI,Environmental Performance Index
+PolicyObjective,ECO,Ecosystem Vitality
+IssueCategory,FOR,Forests
+Indicator,TCL,Tree cover loss
+Indicator,KFL,Tree cover loss within KBAs
+IssueCategory,GRS,Grasslands
+Indicator,GEL,Grassland conversion
+Indicator,KGL,Grassland conversion within KBAs
+IssueCategory,FSH,Fisheries
+Indicator,FCD,Fish catch discarded
+Indicator,BTO,Bottom trawling in the global ocean
+Indicator,BTZ,Bottom trawling in domestic waters
+Indicator,RMS,Regional Marine Trophic Index
+IssueCategory,APO,Air Pollution
+Indicator,NXA,NOX emission trend
+Indicator,SDA,SO2 emission trend
+IssueCategory,AGR,Agriculture
+Indicator,SNM,Sustainable Nitrogen Mgmt. Index
+Indicator,PSU,Phosphorus surplus
+Indicator,RCY,Relative crop yield
+Indicator,PRS,Pesticide pollution risk
+IssueCategory,WRS,Water Resources
+Indicator,WWT,Wastewater treatment
+IssueCategory,BDH,Biodiversity & Habitat
+Indicator,BER,Bioclimatic Ecosystem Resilience
+Indicator,BHI,Biodiversity Habitat Index
+Indicator,RLI,Red List Index
+Indicator,SHI,Species Habitat Index
+Indicator,SPI,Species Protection Index
+Indicator,PAR,Protected Area Representativeness Index
+Indicator,PAC,Protected Area Connectedness Index
+Indicator,TKP,Terrestrial KBA protection
+Indicator,TBN,Terrestrial biome protection
+Indicator,MPE,Marine protection stringency
+Indicator,MKP,Marine KBA protection
+Indicator,MHP,Marine habitat protection
+PolicyObjective,HLT,Environmental Health
+IssueCategory,WMG,Waste Management
+Indicator,SMW,Sustainably managed solid waste
+IssueCategory,HMT,Heavy Metals
+Indicator,PBD,Lead exposure
+IssueCategory,H2O,Sanitation & Drinking Water
+Indicator,USD,Unsafe sanitation
+Indicator,UWD,Unsafe drinking water
+IssueCategory,AIR,Air Quality
+Indicator,VOE,Volatile Organic Compound exposure
+Indicator,SOE,SO2 exposure
+Indicator,COE,Carbon monoxide exposure
+Indicator,NOD,NO2 exposure
+Indicator,OZD,Ozone exposure
+Indicator,HFD,Household solid fuels
+Indicator,PMD,Ambient PM2.5
+PolicyObjective,PCC,Climate Change
+IssueCategory,CCH,Climate Change Mitigation
+Indicator,CDA,CO2 emission trend
+Indicator,CHA,CH4 emission trend
+Indicator,NDA,N2O emission trend
+Indicator,FGA,F-gas emission trend
+Indicator,BCA,Black carbon emission trend
+Indicator,GTP,GHG emissions: trend vs. per capita
+Indicator,GTI,GHG emissions: trend vs. per GDP
+Indicator,GHO,Projected GHG emissions in 2050
+Indicator,LUF,Carbon flux from land use change

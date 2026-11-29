@@ -1,0 +1,493 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-11-29T16:59:47.592235+00:00",
+  "seed": 42,
+  "source": {
+    "path": "data/raw/global_findex/extracted/findex_microdata_2025_labelled_update112425.csv",
+    "sha256": "59f22173a99edf1206504e50cb9329147eae5e944bd6b75c16df5c1b2034472a",
+    "age_policy": {
+      "input_rows": 144090,
+      "excluded_age_missing": 0,
+      "excluded_age_below_min": 0,
+      "excluded_age_above_max": 0,
+      "rows_after_age_rule": 144090,
+      "age_min": 15,
+      "age_max": 100
+    }
+  },
+  "features": {
+    "included": [
+      "age",
+      "female",
+      "educ",
+      "inc_q",
+      "emp_in",
+      "urbanicity"
+    ],
+    "excluded_target_sources": {
+      "has_account": "account",
+      "formal_savings": "fin17a",
+      "formal_borrowing": "fin22a",
+      "uses_digital_payment": "anydigpayment"
+    },
+    "note": "Target definitions and every direct financial-service field stay out of the predictors."
+  },
+  "promotion_rule": {
+    "min_mean_pr_auc_gain": 0.01,
+    "clear_win_pr_auc_gain": 0.03,
+    "require_every_fold_gain": true,
+    "require_brier_not_worse": true,
+    "require_ece_not_worse": true,
+    "require_holdout_gain": true
+  },
+  "models": {
+    "has_account": {
+      "label": "Account ownership",
+      "target_field": "account",
+      "artifact": "has_account_logistic_baseline.joblib",
+      "artifact_version": "1.0.0",
+      "artifact_sha256": "c56edc9db961f6154421c7da5fb02cb134b8587073c8d892ee4137ecdbe99fed",
+      "trained_at": "2026-11-29T12:32:47.067791+00:00",
+      "trained_at_source": "artifact file modification time (original training timestamp not recorded)",
+      "metrics": {
+        "pr_auc": 0.9170288080435257,
+        "roc_auc": 0.7674478792405753,
+        "brier": 0.14478168135699993,
+        "ece": 0.056423279475470815
+      },
+      "training_data": {
+        "observations": 144090,
+        "countries": 140,
+        "train_rows": 115971,
+        "test_rows": 28119,
+        "train_countries": 112,
+        "test_countries": 28
+      },
+      "evaluation": "recorded country-disjoint holdout from reports/phase3_country_holdout_manifest.csv, measured on the deployed artifact",
+      "decision_threshold": 0.4045278052557983,
+      "threshold_f1_oof": 0.823667306224696,
+      "threshold_selection": "weighted F1 on out-of-fold development predictions; holdout never used",
+      "calibration": {
+        "method": "weighted expected calibration error, 10 fixed-width bins",
+        "bins": [
+          {
+            "lower": 0.2,
+            "upper": 0.30000000000000004,
+            "mean_predicted": 0.25734941133245554,
+            "observed_rate": 0.35969679750195405,
+            "weight_share": 0.02704215632844085,
+            "rows": 420
+          },
+          {
+            "lower": 0.30000000000000004,
+            "upper": 0.4,
+            "mean_predicted": 0.35423411157632245,
+            "observed_rate": 0.4705787548341037,
+            "weight_share": 0.03076044730842258,
+            "rows": 493
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "mean_predicted": 0.45838416973117646,
+            "observed_rate": 0.5027783408030085,
+            "weight_share": 0.0617757784373641,
+            "rows": 1146
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6000000000000001,
+            "mean_predicted": 0.5525181337713921,
+            "observed_rate": 0.6331866091481213,
+            "weight_share": 0.12823666443276285,
+            "rows": 2865
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.7000000000000001,
+            "mean_predicted": 0.6473889833760366,
+            "observed_rate": 0.702474591924708,
+            "weight_share": 0.12397564373272184,
+            "rows": 2948
+          },
+          {
+            "lower": 0.7000000000000001,
+            "upper": 0.8,
+            "mean_predicted": 0.7586349185795233,
+            "observed_rate": 0.8244241279381622,
+            "weight_share": 0.18142556027422624,
+            "rows": 4768
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "mean_predicted": 0.8458483533425992,
+            "observed_rate": 0.9022286779337508,
+            "weight_share": 0.2559002854270926,
+            "rows": 7725
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "mean_predicted": 0.9383392228503408,
+            "observed_rate": 0.9582297483200961,
+            "weight_share": 0.19088346405896894,
+            "rows": 7754
+          }
+        ],
+        "adopted": false
+      },
+      "selection": {
+        "decision": "keep_logistic",
+        "reason": "Candidate did not clear: pr_auc_gain_at_least_0.01.",
+        "pr_auc_gain_cv": 0.0060150220597858794,
+        "fold_gains": [
+          0.006292883173409924,
+          0.004043351678955309,
+          0.007617093618550896,
+          0.005603419357476769,
+          0.006518362470535943
+        ],
+        "criteria": {
+          "pr_auc_gain_at_least_0.01": false,
+          "gain_not_from_single_fold": true,
+          "brier_not_worse": true,
+          "ece_not_worse": true,
+          "holdout_pr_auc_gain": true
+        },
+        "best_tree_candidate": "hgb_lr0.05_leaves15",
+        "explainability_plan": "Not applicable: logistic retained."
+      }
+    },
+    "formal_savings": {
+      "label": "Formal savings",
+      "target_field": "fin17a",
+      "artifact": "formal_savings_logistic_baseline.joblib",
+      "artifact_version": "1.0.0",
+      "artifact_sha256": "e465b87247e9efafbdfa5b5484ad7ad5c51d67bdbf675bac3408d13a6de72aab",
+      "trained_at": "2026-11-29T12:32:47.568670+00:00",
+      "trained_at_source": "artifact file modification time (original training timestamp not recorded)",
+      "metrics": {
+        "pr_auc": 0.35349404697762143,
+        "roc_auc": 0.707209501845204,
+        "brier": 0.133786419335293,
+        "ece": 0.02871753592787679
+      },
+      "training_data": {
+        "observations": 102261,
+        "countries": 98,
+        "train_rows": 82280,
+        "test_rows": 19981,
+        "train_countries": 78,
+        "test_countries": 20
+      },
+      "evaluation": "recorded country-disjoint holdout from reports/phase3_country_holdout_manifest.csv, measured on the deployed artifact",
+      "decision_threshold": 0.21762784410987637,
+      "threshold_f1_oof": 0.4541237891431416,
+      "threshold_selection": "weighted F1 on out-of-fold development predictions; holdout never used",
+      "calibration": {
+        "method": "weighted expected calibration error, 10 fixed-width bins",
+        "bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.1,
+            "mean_predicted": 0.06958109599737637,
+            "observed_rate": 0.06490402331863464,
+            "weight_share": 0.22874485427691216,
+            "rows": 3755
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "mean_predicted": 0.1446081182618149,
+            "observed_rate": 0.12699573540639508,
+            "weight_share": 0.36282454431671846,
+            "rows": 6364
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.30000000000000004,
+            "mean_predicted": 0.24913669885043005,
+            "observed_rate": 0.20313693418458764,
+            "weight_share": 0.1946597632017503,
+            "rows": 4145
+          },
+          {
+            "lower": 0.30000000000000004,
+            "upper": 0.4,
+            "mean_predicted": 0.34580074775140934,
+            "observed_rate": 0.2990151457348912,
+            "weight_share": 0.12550840098276178,
+            "rows": 3122
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "mean_predicted": 0.43874109340649975,
+            "observed_rate": 0.3518043935371604,
+            "weight_share": 0.04070450322254447,
+            "rows": 1153
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6000000000000001,
+            "mean_predicted": 0.5529860302992167,
+            "observed_rate": 0.4864512393326086,
+            "weight_share": 0.030863912231283448,
+            "rows": 968
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.7000000000000001,
+            "mean_predicted": 0.6274775469375057,
+            "observed_rate": 0.5775877465181372,
+            "weight_share": 0.01666551207589487,
+            "rows": 473
+          },
+          {
+            "lower": 0.7000000000000001,
+            "upper": 0.8,
+            "mean_predicted": 0.7366776080728079,
+            "observed_rate": 1.0,
+            "weight_share": 2.85096921344502e-05,
+            "rows": 1
+          }
+        ],
+        "adopted": false
+      },
+      "selection": {
+        "decision": "keep_logistic",
+        "reason": "Candidate did not clear: pr_auc_gain_at_least_0.01, gain_not_from_single_fold, brier_not_worse, ece_not_worse.",
+        "pr_auc_gain_cv": 0.0011886411308280609,
+        "fold_gains": [
+          0.008832057124397719,
+          -0.01196556803525517,
+          0.0064644599460249585,
+          -0.005204132066914835,
+          0.007816388685887798
+        ],
+        "criteria": {
+          "pr_auc_gain_at_least_0.01": false,
+          "gain_not_from_single_fold": false,
+          "brier_not_worse": false,
+          "ece_not_worse": false,
+          "holdout_pr_auc_gain": true
+        },
+        "best_tree_candidate": "hgb_lr0.05_leaves15",
+        "explainability_plan": "Not applicable: logistic retained."
+      }
+    },
+    "formal_borrowing": {
+      "label": "Formal borrowing",
+      "target_field": "fin22a",
+      "artifact": "formal_borrowing_logistic_baseline.joblib",
+      "artifact_version": "1.0.0",
+      "artifact_sha256": "9631458317c312a732cb3d453c07af0e6fdfaffab76e13736ba9fe4bd2209a66",
+      "trained_at": "2026-11-29T12:32:48.061117+00:00",
+      "trained_at_source": "artifact file modification time (original training timestamp not recorded)",
+      "metrics": {
+        "pr_auc": 0.1438837421763775,
+        "roc_auc": 0.6522640126500059,
+        "brier": 0.07693417079457206,
+        "ece": 0.007705207768822637
+      },
+      "training_data": {
+        "observations": 102644,
+        "countries": 98,
+        "train_rows": 82620,
+        "test_rows": 20024,
+        "train_countries": 78,
+        "test_countries": 20
+      },
+      "evaluation": "recorded country-disjoint holdout from reports/phase3_country_holdout_manifest.csv, measured on the deployed artifact",
+      "decision_threshold": 0.1149416716294741,
+      "threshold_f1_oof": 0.23569378429609408,
+      "threshold_selection": "weighted F1 on out-of-fold development predictions; holdout never used",
+      "calibration": {
+        "method": "weighted expected calibration error, 10 fixed-width bins",
+        "bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.1,
+            "mean_predicted": 0.06039493912711127,
+            "observed_rate": 0.05646667267354603,
+            "weight_share": 0.5744201650150826,
+            "rows": 10077
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "mean_predicted": 0.1292620607705014,
+            "observed_rate": 0.11651577474833856,
+            "weight_share": 0.38177538296654523,
+            "rows": 8575
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.30000000000000004,
+            "mean_predicted": 0.22420111896520886,
+            "observed_rate": 0.2113963288973012,
+            "weight_share": 0.0436234510442585,
+            "rows": 1365
+          },
+          {
+            "lower": 0.30000000000000004,
+            "upper": 0.4,
+            "mean_predicted": 0.3361535486198796,
+            "observed_rate": 0.20397224800587055,
+            "weight_share": 0.00018100097411377796,
+            "rows": 7
+          }
+        ],
+        "adopted": false
+      },
+      "selection": {
+        "decision": "keep_logistic",
+        "reason": "Candidate did not clear: pr_auc_gain_at_least_0.01, gain_not_from_single_fold, ece_not_worse.",
+        "pr_auc_gain_cv": 0.007261953898722862,
+        "fold_gains": [
+          0.01064558117976791,
+          0.009978908005791987,
+          0.006950661726926766,
+          -0.0006620361696163257,
+          0.009396654750743888
+        ],
+        "criteria": {
+          "pr_auc_gain_at_least_0.01": false,
+          "gain_not_from_single_fold": false,
+          "brier_not_worse": true,
+          "ece_not_worse": false,
+          "holdout_pr_auc_gain": true
+        },
+        "best_tree_candidate": "hgb_lr0.05_leaves15",
+        "explainability_plan": "Not applicable: logistic retained."
+      }
+    },
+    "uses_digital_payment": {
+      "label": "Digital payments",
+      "target_field": "anydigpayment",
+      "artifact": "uses_digital_payment_logistic_baseline.joblib",
+      "artifact_version": "1.0.0",
+      "artifact_sha256": "0d196750b8ffbf452b7da8c7b799bc9dcad519347e3cd556b59c120cc373343e",
+      "trained_at": "2026-11-29T12:32:48.534378+00:00",
+      "trained_at_source": "artifact file modification time (original training timestamp not recorded)",
+      "metrics": {
+        "pr_auc": 0.6945750307780545,
+        "roc_auc": 0.6897800199274216,
+        "brier": 0.22402823039544068,
+        "ece": 0.03878038265215381
+      },
+      "training_data": {
+        "observations": 102954,
+        "countries": 98,
+        "train_rows": 82886,
+        "test_rows": 20068,
+        "train_countries": 78,
+        "test_countries": 20
+      },
+      "evaluation": "recorded country-disjoint holdout from reports/phase3_country_holdout_manifest.csv, measured on the deployed artifact",
+      "decision_threshold": 0.344662777098373,
+      "threshold_f1_oof": 0.7179144348747547,
+      "threshold_selection": "weighted F1 on out-of-fold development predictions; holdout never used",
+      "calibration": {
+        "method": "weighted expected calibration error, 10 fixed-width bins",
+        "bins": [
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "mean_predicted": 0.17386956600779874,
+            "observed_rate": 0.28608161290845063,
+            "weight_share": 0.04604054432006151,
+            "rows": 577
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.30000000000000004,
+            "mean_predicted": 0.2496628686260999,
+            "observed_rate": 0.2873596752639832,
+            "weight_share": 0.09169712064723577,
+            "rows": 1466
+          },
+          {
+            "lower": 0.30000000000000004,
+            "upper": 0.4,
+            "mean_predicted": 0.353902316563512,
+            "observed_rate": 0.3452605750421041,
+            "weight_share": 0.15174201033266002,
+            "rows": 2589
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "mean_predicted": 0.4497158417097856,
+            "observed_rate": 0.44118785856316206,
+            "weight_share": 0.19464562218335363,
+            "rows": 3329
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6000000000000001,
+            "mean_predicted": 0.5470437561903012,
+            "observed_rate": 0.4754185081192601,
+            "weight_share": 0.14117972779566193,
+            "rows": 2725
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.7000000000000001,
+            "mean_predicted": 0.6528703935563296,
+            "observed_rate": 0.6066187661717056,
+            "weight_share": 0.1382832474907629,
+            "rows": 3108
+          },
+          {
+            "lower": 0.7000000000000001,
+            "upper": 0.8,
+            "mean_predicted": 0.7451623100256042,
+            "observed_rate": 0.7004135200985,
+            "weight_share": 0.15011113440566087,
+            "rows": 3744
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "mean_predicted": 0.8527866927252955,
+            "observed_rate": 0.8000041009937308,
+            "weight_share": 0.06553077947338645,
+            "rows": 1915
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "mean_predicted": 0.9139353343770085,
+            "observed_rate": 0.8897605273364224,
+            "weight_share": 0.020769813351216884,
+            "rows": 615
+          }
+        ],
+        "adopted": false
+      },
+      "selection": {
+        "decision": "keep_logistic",
+        "reason": "Candidate did not clear: pr_auc_gain_at_least_0.01.",
+        "pr_auc_gain_cv": 0.007126636180014301,
+        "fold_gains": [
+          0.00468000228782528,
+          0.013348568515206938,
+          0.005608833603510832,
+          0.008331040002108492,
+          0.003664736491419962
+        ],
+        "criteria": {
+          "pr_auc_gain_at_least_0.01": false,
+          "gain_not_from_single_fold": true,
+          "brier_not_worse": true,
+          "ece_not_worse": true,
+          "holdout_pr_auc_gain": true
+        },
+        "best_tree_candidate": "hgb_lr0.05_leaves15",
+        "explainability_plan": "Not applicable: logistic retained."
+      }
+    }
+  }
+}

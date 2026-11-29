@@ -1,0 +1,205 @@
+{
+  "phase": "after",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "screenshots": [
+    "after-light-1440x1000.png",
+    "after-light-768x1024.png",
+    "after-light-375x812.png",
+    "after-dark-1440x1000.png",
+    "after-dark-768x1024.png",
+    "after-dark-375x812.png"
+  ],
+  "canvasCount": 1,
+  "pageText": "Data intelligenceSource quality and coverageDataset roles, observation levels, vintages, and missingness for the runtime context.Quality CSVInventoryEPI 2026177available rows · 22 missing key valuesprocessed country snapshotND-GAIN latest per country190available rows · 9 missing key valuesannual data retained with observation yearIMF FAS latest available per country189available rows · 10 missing key valuescountry-level aggregate; year retainedSource catalogueWhat each dataset can supportPaths ar",
+  "workflow": {
+    "initialGlobeCanvasCount": 1,
+    "defaultCountry": "South Korea",
+    "centerMarkerClick": "PASS",
+    "otherMarkerClick": "Japan",
+    "pauseControl": "PASS",
+    "resetControl": "PASS",
+    "playControl": "PASS",
+    "ND-GAIN": "PASS",
+    "Financial Access": "PASS",
+    "SII index": "PASS",
+    "EPI": "PASS",
+    "metricVisualChange": [
+      "ND-GAIN",
+      "Financial Access",
+      "SII index",
+      "EPI"
+    ],
+    "backend": {
+      "readyStatus": 200
+    },
+    "crossContinentMarkerClicks": [
+      {
+        "iso3": "IND",
+        "name": "India",
+        "epi": 22.46,
+        "epiVisible": true
+      },
+      {
+        "iso3": "KEN",
+        "name": "Kenya",
+        "epi": 36.1,
+        "epiVisible": true
+      },
+      {
+        "iso3": "BRA",
+        "name": "Brazil",
+        "epi": 48.27,
+        "epiVisible": true
+      },
+      {
+        "iso3": "CAN",
+        "name": "Canada",
+        "epi": 57.78,
+        "epiVisible": true
+      },
+      {
+        "iso3": "JPN",
+        "name": "Japan",
+        "epi": 63.15,
+        "epiVisible": true
+      }
+    ],
+    "applicationRoutes": [
+      {
+        "route": "/",
+        "width": 1440,
+        "documentWidth": 1430,
+        "status": "PASS"
+      },
+      {
+        "route": "/",
+        "width": 768,
+        "documentWidth": 758,
+        "status": "PASS"
+      },
+      {
+        "route": "/",
+        "width": 375,
+        "documentWidth": 366,
+        "status": "PASS"
+      },
+      {
+        "route": "/countries",
+        "width": 1440,
+        "documentWidth": 1430,
+        "status": "PASS"
+      },
+      {
+        "route": "/countries",
+        "width": 768,
+        "documentWidth": 758,
+        "status": "PASS"
+      },
+      {
+        "route": "/countries",
+        "width": 375,
+        "documentWidth": 366,
+        "status": "PASS"
+      },
+      {
+        "route": "/individual",
+        "width": 1440,
+        "documentWidth": 1440,
+        "status": "PASS"
+      },
+      {
+        "route": "/individual",
+        "width": 768,
+        "documentWidth": 758,
+        "status": "PASS"
+      },
+      {
+        "route": "/individual",
+        "width": 375,
+        "documentWidth": 366,
+        "status": "PASS"
+      },
+      {
+        "route": "/business",
+        "width": 1440,
+        "documentWidth": 1430,
+        "status": "PASS"
+      },
+      {
+        "route": "/business",
+        "width": 768,
+        "documentWidth": 758,
+        "status": "PASS"
+      },
+      {
+        "route": "/business",
+        "width": 375,
+        "documentWidth": 366,
+        "status": "PASS"
+      },
+      {
+        "route": "/scoring",
+        "width": 1440,
+        "documentWidth": 1440,
+        "status": "PASS"
+      },
+      {
+        "route": "/scoring",
+        "width": 768,
+        "documentWidth": 758,
+        "status": "PASS"
+      },
+      {
+        "route": "/scoring",
+        "width": 375,
+        "documentWidth": 366,
+        "status": "PASS"
+      },
+      {
+        "route": "/models",
+        "width": 1440,
+        "documentWidth": 1430,
+        "status": "PASS"
+      },
+      {
+        "route": "/models",
+        "width": 768,
+        "documentWidth": 758,
+        "status": "PASS"
+      },
+      {
+        "route": "/models",
+        "width": 375,
+        "documentWidth": 366,
+        "status": "PASS"
+      },
+      {
+        "route": "/data",
+        "width": 1440,
+        "documentWidth": 1430,
+        "status": "PASS"
+      },
+      {
+        "route": "/data",
+        "width": 768,
+        "documentWidth": 758,
+        "status": "PASS"
+      },
+      {
+        "route": "/data",
+        "width": 375,
+        "documentWidth": 366,
+        "status": "PASS"
+      }
+    ]
+  },
+  "consoleErrors": [],
+  "badResponses": [],
+  "failedRequests": [
+    {
+      "url": "http://127.0.0.1:8000/ready",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "finalUrl": "http://127.0.0.1:3000/data"
+}

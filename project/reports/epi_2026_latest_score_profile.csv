@@ -1,0 +1,64 @@
+column,TLA,valid_countries,missing_countries,minimum,median,maximum,Type,Component
+EPI.new,EPI,177,0,21.78,40.72,74.79,EPI,Environmental Performance Index
+HLT.new,HLT,177,0,14.32,43.63,96.66,PolicyObjective,Environmental Health
+AIR.new,AIR,177,0,6.33,37.33,97.04,IssueCategory,Air Quality
+PMD.new,PMD,177,0,0.0,31.38,100.0,Indicator,Ambient PM2.5
+HFD.new,HFD,177,0,0.0,45.84,100.0,Indicator,Household solid fuels
+OZD.new,OZD,177,0,0.0,42.4,100.0,Indicator,Ozone exposure
+NOD.new,NOD,177,0,6.44,55.97,100.0,Indicator,NO2 exposure
+COE.new,COE,177,0,0.0,57.43,96.76,Indicator,Carbon monoxide exposure
+SOE.new,SOE,177,0,0.0,47.85,100.0,Indicator,SO2 exposure
+VOE.new,VOE,177,0,0.0,34.53,100.0,Indicator,Volatile Organic Compound exposure
+H2O.new,H2O,177,0,1.6,53.93,100.0,IssueCategory,Sanitation & Drinking Water
+USD.new,USD,177,0,1.54,56.89,100.0,Indicator,Unsafe sanitation
+UWD.new,UWD,177,0,1.65,52.43,100.0,Indicator,Unsafe drinking water
+HMT.new,HMT,177,0,0.0,49.32,100.0,IssueCategory,Heavy Metals
+PBD.new,PBD,177,0,0.0,49.32,100.0,Indicator,Lead exposure
+WMG.new,WMG,177,0,0.0,66.05,100.0,IssueCategory,Waste Management
+SMW.new,SMW,177,0,0.0,66.05,100.0,Indicator,Sustainably managed solid waste
+ECO.new,ECO,177,0,21.1,43.28,68.56,PolicyObjective,Ecosystem Vitality
+BDH.new,BDH,177,0,5.71,43.8,77.2,IssueCategory,Biodiversity & Habitat
+MHP.new,MHP,111,66,0.0,21.03,96.18,Indicator,Marine habitat protection
+MKP.new,MKP,125,52,0.0,30.61,99.21,Indicator,Marine KBA protection
+MPE.new,MPE,121,56,0.0,24.12,100.0,Indicator,Marine protection stringency
+TBN.new,TBN,177,0,0.64,56.5,100.0,Indicator,Terrestrial biome protection
+TKP.new,TKP,177,0,0.0,60.62,100.0,Indicator,Terrestrial KBA protection
+PAR.new,PAR,176,1,3.58,28.615000000000002,81.79,Indicator,Protected Area Representativeness Index
+PAC.new,PAC,176,1,0.0,20.705,92.51,Indicator,Protected Area Connectedness Index
+SPI.new,SPI,177,0,0.0,56.51,100.0,Indicator,Species Protection Index
+SHI.new,SHI,128,49,0.0,66.75,100.0,Indicator,Species Habitat Index
+RLI.new,RLI,176,1,0.0,56.89,100.0,Indicator,Red List Index
+BHI.new,BHI,176,1,0.0,40.465,100.0,Indicator,Biodiversity Habitat Index
+BER.new,BER,176,1,0.0,36.245,100.0,Indicator,Bioclimatic Ecosystem Resilience
+FSH.new,FSH,133,44,16.75,54.14,89.57,IssueCategory,Fisheries
+FCD.new,FCD,128,49,0.0,52.135000000000005,99.98,Indicator,Fish catch discarded
+BTO.new,BTO,133,44,0.0,63.17,100.0,Indicator,Bottom trawling in the global ocean
+BTZ.new,BTZ,133,44,0.0,55.19,100.0,Indicator,Bottom trawling in domestic waters
+RMS.new,RMS,133,44,0.0,49.78,100.0,Indicator,Regional Marine Trophic Index
+FOR.new,FOR,161,16,0.0,16.76,100.0,IssueCategory,Forests
+TCL.new,TCL,161,16,0.0,16.76,100.0,Indicator,Tree cover loss
+KFL.new,KFL,157,20,0.0,15.3,100.0,Indicator,Tree cover loss within KBAs
+GRS.new,GRS,155,22,1.25,57.96,100.0,IssueCategory,Grasslands
+GEL.new,GEL,155,22,0.0,56.97,100.0,Indicator,Grassland conversion
+KGL.new,KGL,154,23,0.0,57.995000000000005,100.0,Indicator,Grassland conversion within KBAs
+APO.new,APO,177,0,0.0,51.84,100.0,IssueCategory,Air Pollution
+NXA.new,NXA,177,0,0.0,49.74,100.0,Indicator,NOX emission trend
+SDA.new,SDA,177,0,0.0,54.77,100.0,Indicator,SO2 emission trend
+AGR.new,AGR,177,0,5.85,51.23,90.72,IssueCategory,Agriculture
+SNM.new,SNM,177,0,0.0,42.96,87.46,Indicator,Sustainable Nitrogen Mgmt. Index
+PSU.new,PSU,177,0,0.0,56.9,100.0,Indicator,Phosphorus surplus
+RCY.new,RCY,116,61,0.0,6.93,100.0,Indicator,Relative crop yield
+PRS.new,PRS,177,0,0.0,59.85,99.58,Indicator,Pesticide pollution risk
+WRS.new,WRS,177,0,0.0,34.65,100.0,IssueCategory,Water Resources
+WWT.new,WWT,177,0,0.0,34.65,100.0,Indicator,Wastewater treatment
+PCC.new,PCC,177,0,3.67,38.11,90.58,PolicyObjective,Climate Change
+CCH.new,CCH,177,0,3.67,38.11,90.58,IssueCategory,Climate Change Mitigation
+CDA.new,CDA,177,0,0.0,42.62,100.0,Indicator,CO2 emission trend
+CHA.new,CHA,177,0,0.0,44.84,100.0,Indicator,CH4 emission trend
+NDA.new,NDA,177,0,0.0,42.1,100.0,Indicator,N2O emission trend
+FGA.new,FGA,148,29,0.0,21.825,100.0,Indicator,F-gas emission trend
+BCA.new,BCA,177,0,0.0,56.59,100.0,Indicator,Black carbon emission trend
+GTP.new,GTP,177,0,0.0,34.01,79.65,Indicator,GHG emissions: trend vs. per capita
+GTI.new,GTI,177,0,0.0,39.59,100.0,Indicator,GHG emissions: trend vs. per GDP
+GHO.new,GHO,177,0,0.0,18.82,100.0,Indicator,Projected GHG emissions in 2050
+LUF.new,LUF,160,17,0.0,40.78,100.0,Indicator,Carbon flux from land use change

@@ -1,0 +1,7 @@
+name,level,vintage,path,used_for
+Global Findex 2025,individual survey microdata,2024 fieldwork,data/raw/global_findex/extracted/findex_microdata_2025_labelled_update112425.csv,four preliminary inclusion classifiers
+EPI,country snapshot,2026 release,data/processed/environmental_indices/epi_2026_country_scores.csv,provisional green-context proxy
+ND-GAIN,country-year,1995–2024; integration extract 2010–2024,data/processed/environmental_indices/ndgain_country_year_2010_2024.csv,vulnerability and readiness context
+IMF FAS,country-year aggregate,2010–2024,data/processed/imf_fas/imf_fas_sii_country_year_2010_2024.csv,financial infrastructure and usage context
+Enterprise Surveys,country survey aggregates,multiple country-specific survey years,data/raw/enterprise_surveys/aggregate/indicators_long_view_November_11_2024.csv,aggregate business context only; no firm predictions
+WDI,country-year,2010–2024,data/raw/wdi/wdi_country_year_2010_2024.csv,macro and digital context (not yet exposed in MVP endpoints)

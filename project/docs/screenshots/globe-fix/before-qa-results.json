@@ -1,0 +1,20 @@
+{
+  "phase": "before",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "screenshots": [
+    "before-light-1440x1000.png",
+    "before-light-768x1024.png",
+    "before-light-375x812.png",
+    "before-dark-1440x1000.png",
+    "before-dark-768x1024.png",
+    "before-dark-375x812.png"
+  ],
+  "canvasCount": 1,
+  "pageText": "EXECUTIVE OVERVIEW · RESEARCH MVP\n\nSustainable inclusion, in context.\n\nA connected view of financial access, country infrastructure, and environmental performance — with every vintage kept visible.\n\nExport context\nRun an assessment\n\nCountry context\n\n198\n\ncountries in processed joins\n\nlive\n\nEPI coverage\n\n177\n\nEPI 2026 country scores\n\nlive\n\nFinancial access\n\n189\n\ncountries with IMF FAS data\n\nlive\n\nBaseline models\n\n4\n\npreliminary Findex models\n\nlive\nCOUNTRY LANDSCAPE\nExplore the inclusion landscape",
+  "workflow": {},
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+    "Failed to load resource: the server responded with a status of 400 (Bad Request)"
+  ],
+  "finalUrl": "http://localhost:3000/"
+}

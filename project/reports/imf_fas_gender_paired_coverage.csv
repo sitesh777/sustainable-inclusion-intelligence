@@ -1,0 +1,7 @@
+INDICATOR,TYPE_OF_TRANSFORMATION,SECTOR,COUNTERPARTY_SECTOR,paired_countries,paired_country_years,first_year,last_year
+Borrowers,"Per 1,000 adults","Deposit-taking corporations, except the central bank",Households,64,551,2010,2024
+Borrowers,"Per 1,000 adults",All Microfinance institutions,Households,36,235,2010,2024
+Deposit accounts,"Per 1,000 adults","Deposit-taking corporations, except the central bank",Households,59,490,2010,2024
+Depositors,"Per 1,000 adults","Deposit-taking corporations, except the central bank",Households,52,419,2010,2024
+Loan accounts,"Per 1,000 adults","Deposit-taking corporations, except the central bank",Households,62,535,2010,2024
+Loan accounts,"Per 1,000 adults",All Microfinance institutions,Households,37,252,2010,2024

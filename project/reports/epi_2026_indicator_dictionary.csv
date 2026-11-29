@@ -1,0 +1,19 @@
+Type,TLA,Component,Column_template,Meaning,Notes
+EPI,EPI,Environmental Performance Index,iso,ISO 3166-1 alpha-3 country code,TLA
+PolicyObjective,ECO,Ecosystem Vitality,country,Country name,Difference in scores
+IssueCategory,FOR,Forests,TLA.new,Scores using most recent data,World score
+Indicator,TCL,Tree cover loss,TLA.chg,Difference in score between most recent data and data ≤10 years prior (see note),
+Indicator,KFL,Tree cover loss within KBAs,TLA.rank,World rank among applicable countries in the 2026 EPI,
+IssueCategory,GRS,Grasslands,TLA.rgn.mean,Mean score for EPI region (equal weight to every country),
+Indicator,GEL,Grassland conversion,TLA.rgn.rank,Country rank within EPI region,
+Indicator,KGL,Grassland conversion within KBAs,TLA.wld.mean,World score (see note),
+IssueCategory,FSH,Fisheries,EPI.#,The nine countries closest in EPI score,
+Indicator,FCD,Fish catch discarded,GPC.#,The nine countries closes in GDP per capita,
+Indicator,BTO,Bottom trawling in the global ocean,KNN.#,The nine countries closest in k-nearest neighbor analysis using the 12 issue category scores,
+Indicator,BTZ,Bottom trawling in domestic waters,GRP.#,The nine countries closest in EPI score within each country's group,
+Indicator,RMS,Regional Marine Trophic Index,region,EPI regions,
+IssueCategory,APO,Air Pollution,groupname,Alternative country grouping,
+Indicator,NXA,NOX emission trend,GDP,"Gross Domestic Product [PPP, constant 2021 international $, billions] in 2024",
+Indicator,SDA,SO2 emission trend,GPC,GDP per capita in 2024,
+IssueCategory,AGR,Agriculture,POP,Population [millions] in 2024,
+Indicator,SNM,Sustainable Nitrogen Mgmt. Index,LDA,Land area [sq. km] in 2023,

@@ -1,0 +1,39 @@
+{
+  "phase": "after",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+  "screenshots": [
+    "after-light-1440x1000.png",
+    "after-light-768x1024.png",
+    "after-light-375x812.png",
+    "after-dark-1440x1000.png",
+    "after-dark-768x1024.png",
+    "after-dark-375x812.png"
+  ],
+  "canvasCount": 1,
+  "pageText": "Executive overview · Research MVPSustainable inclusion, in context.A connected view of financial access, country infrastructure, and environmental performance — with every vintage kept visible.Export contextRun an assessmentCountry context199countries in processed joinsliveEPI coverage177EPI 2026 country scoresliveFinancial access189countries with IMF FAS dataliveBaseline models4preliminary Findex modelsliveCountry landscapeExplore the inclusion landscapeEPI is a 2026 snapshot; ND-GAIN retains e",
+  "workflow": {
+    "defaultCountry": "South Korea",
+    "centerMarkerClick": "PASS",
+    "otherMarkerClick": "Japan",
+    "pauseControl": "PASS",
+    "resetControl": "PASS",
+    "playControl": "PASS",
+    "ND-GAIN": "PASS",
+    "Financial Access": "PASS",
+    "SII index": "PASS",
+    "EPI": "PASS",
+    "metricVisualChange": [
+      "ND-GAIN",
+      "Financial Access",
+      "SII index",
+      "EPI"
+    ],
+    "backend": {
+      "readyStatus": 200
+    }
+  },
+  "consoleErrors": [],
+  "badResponses": [],
+  "failedRequests": [],
+  "finalUrl": "http://localhost:3002/"
+}

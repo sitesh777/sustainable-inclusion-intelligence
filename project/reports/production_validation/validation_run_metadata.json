@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "final_test_fraction_by_country": 0.2,
+  "calibration_country_fraction_of_development": 0.2,
+  "calibration_methods": [
+    "sigmoid logistic recalibration",
+    "isotonic regression"
+  ],
+  "cluster_bootstrap_replicates": 200,
+  "cluster_unit": "economycode",
+  "subgroup_minimum_n": 500,
+  "notes": [
+    "This is internal retrospective validation, not independent certification.",
+    "Temporal scores are across independent Findex rounds and coding comparability still needs codebook review.",
+    "Country-cluster confidence intervals do not replace official survey design variance estimation.",
+    "Subgroup tables are descriptive and do not establish fairness."
+  ]
+}

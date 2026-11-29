@@ -1,0 +1,50 @@
+INDICATOR,UNIT,SECTOR,series_count,countries
+Active mobile money accounts,Number,Not applicable,382,191
+Automated teller machines (ATMs),Number,Not applicable,585,195
+Borrowers,Number,All Microfinance institutions,264,181
+Borrowers,Number,Credit unions and credit cooperatives,730,184
+Borrowers,Number,Deposit taking microfinance institutions,711,181
+Borrowers,Number,"Deposit-taking corporations, except the central bank",1410,189
+Borrowers,Number,Non-deposit taking microfinance institutions,716,182
+Borrowers,Percent,"Deposit-taking corporations, except the central bank",63,63
+Branches excluding headquarters,Number,All Microfinance institutions,365,186
+Branches excluding headquarters,Number,Credit unions and credit cooperatives,557,187
+Branches excluding headquarters,Number,Deposit taking microfinance institutions,186,186
+Branches excluding headquarters,Number,"Deposit-taking corporations, except the central bank",582,194
+Branches excluding headquarters,Number,Non-deposit taking microfinance institutions,184,184
+Branches excluding headquarters,Number,Other deposit takers,284,189
+Deposit accounts,Number,Credit unions and credit cooperatives,726,183
+Deposit accounts,Number,Deposit taking microfinance institutions,710,181
+Deposit accounts,Number,"Deposit-taking corporations, except the central bank",1385,188
+Deposit accounts,Percent,"Deposit-taking corporations, except the central bank",50,50
+Depositors,Number,Credit unions and credit cooperatives,730,184
+Depositors,Number,Deposit taking microfinance institutions,711,181
+Depositors,Number,"Deposit-taking corporations, except the central bank",1380,190
+Depositors,Percent,"Deposit-taking corporations, except the central bank",45,45
+Loan accounts,Number,All Microfinance institutions,261,182
+Loan accounts,Number,Credit unions and credit cooperatives,728,183
+Loan accounts,Number,Deposit taking microfinance institutions,713,183
+Loan accounts,Number,"Deposit-taking corporations, except the central bank",1393,187
+Loan accounts,Number,Non-deposit taking microfinance institutions,714,181
+Loan accounts,Percent,"Deposit-taking corporations, except the central bank",71,71
+Mobile and internet banking transactions (during the reference year),Domestic currency,"Deposit-taking corporations, except the central bank",195,195
+Mobile and internet banking transactions (during the reference year),Number,"Deposit-taking corporations, except the central bank",180,180
+Mobile and internet banking transactions (during the reference year),Number,Not applicable,116,116
+Mobile and internet banking transactions (during the reference year),Percent,Not applicable,110,110
+Mobile money transactions (during the reference year),Number,Not applicable,382,191
+Outstanding deposits,Domestic currency,Credit unions and credit cooperatives,585,195
+Outstanding deposits,Domestic currency,Deposit taking microfinance institutions,780,195
+Outstanding deposits,Domestic currency,"Deposit-taking corporations, except the central bank",975,195
+Outstanding deposits,Domestic currency,Other deposit takers,390,195
+Outstanding deposits,Percent,Credit unions and credit cooperatives,186,186
+Outstanding deposits,Percent,"Deposit-taking corporations, except the central bank",561,195
+Outstanding deposits,Percent,Other deposit takers,187,187
+Outstanding loans,Domestic currency,Credit unions and credit cooperatives,586,195
+Outstanding loans,Domestic currency,Deposit taking microfinance institutions,780,195
+Outstanding loans,Domestic currency,"Deposit-taking corporations, except the central bank",975,195
+Outstanding loans,Domestic currency,Non-deposit taking microfinance institutions,780,195
+Outstanding loans,Domestic currency,Other deposit takers,390,195
+Outstanding loans,Percent,All Microfinance institutions,185,185
+Outstanding loans,Percent,Credit unions and credit cooperatives,186,186
+Outstanding loans,Percent,"Deposit-taking corporations, except the central bank",567,195
+Outstanding loans,Percent,Other deposit takers,185,185

@@ -1,0 +1,196 @@
+country_name_imf,iso3,mapping_method,review_required,country_code,code_standard,wdi_code_match
+"Afghanistan, Islamic Republic of",AFG,explicit_reviewed_alias,False,AFG,ISO 3166-1 alpha-3,True
+Albania,ALB,exact_pycountry_name,False,ALB,ISO 3166-1 alpha-3,True
+Algeria,DZA,exact_pycountry_name,False,DZA,ISO 3166-1 alpha-3,True
+"Andorra, Principality of",AND,explicit_reviewed_alias,False,AND,ISO 3166-1 alpha-3,True
+Angola,AGO,exact_pycountry_name,False,AGO,ISO 3166-1 alpha-3,True
+"Anguilla, United Kingdom-British Overseas Territory",AIA,explicit_reviewed_alias,True,AIA,ISO 3166-1 alpha-3,False
+Antigua and Barbuda,ATG,exact_pycountry_name,False,ATG,ISO 3166-1 alpha-3,True
+Argentina,ARG,exact_pycountry_name,False,ARG,ISO 3166-1 alpha-3,True
+"Armenia, Republic of",ARM,explicit_reviewed_alias,False,ARM,ISO 3166-1 alpha-3,True
+"Aruba, Kingdom of the Netherlands",ABW,explicit_reviewed_alias,False,ABW,ISO 3166-1 alpha-3,True
+Australia,AUS,exact_pycountry_name,False,AUS,ISO 3166-1 alpha-3,True
+Austria,AUT,exact_pycountry_name,False,AUT,ISO 3166-1 alpha-3,True
+"Azerbaijan, Republic of",AZE,explicit_reviewed_alias,False,AZE,ISO 3166-1 alpha-3,True
+"Bahamas, The",BHS,explicit_alias,False,BHS,ISO 3166-1 alpha-3,True
+"Bahrain, Kingdom of",BHR,explicit_reviewed_alias,False,BHR,ISO 3166-1 alpha-3,True
+Bangladesh,BGD,exact_pycountry_name,False,BGD,ISO 3166-1 alpha-3,True
+Barbados,BRB,exact_pycountry_name,False,BRB,ISO 3166-1 alpha-3,True
+"Belarus, Republic of",BLR,explicit_reviewed_alias,False,BLR,ISO 3166-1 alpha-3,True
+Belgium,BEL,exact_pycountry_name,False,BEL,ISO 3166-1 alpha-3,True
+Belize,BLZ,exact_pycountry_name,False,BLZ,ISO 3166-1 alpha-3,True
+Benin,BEN,exact_pycountry_name,False,BEN,ISO 3166-1 alpha-3,True
+Bhutan,BTN,exact_pycountry_name,False,BTN,ISO 3166-1 alpha-3,True
+Bolivia,BOL,exact_pycountry_name,False,BOL,ISO 3166-1 alpha-3,True
+Bosnia and Herzegovina,BIH,exact_pycountry_name,False,BIH,ISO 3166-1 alpha-3,True
+Botswana,BWA,exact_pycountry_name,False,BWA,ISO 3166-1 alpha-3,True
+Brazil,BRA,exact_pycountry_name,False,BRA,ISO 3166-1 alpha-3,True
+Brunei Darussalam,BRN,exact_pycountry_name,False,BRN,ISO 3166-1 alpha-3,True
+Bulgaria,BGR,exact_pycountry_name,False,BGR,ISO 3166-1 alpha-3,True
+Burkina Faso,BFA,exact_pycountry_name,False,BFA,ISO 3166-1 alpha-3,True
+Burundi,BDI,exact_pycountry_name,False,BDI,ISO 3166-1 alpha-3,True
+Cabo Verde,CPV,exact_pycountry_name,False,CPV,ISO 3166-1 alpha-3,True
+Cambodia,KHM,exact_pycountry_name,False,KHM,ISO 3166-1 alpha-3,True
+Cameroon,CMR,exact_pycountry_name,False,CMR,ISO 3166-1 alpha-3,True
+Canada,CAN,exact_pycountry_name,False,CAN,ISO 3166-1 alpha-3,True
+Central African Republic,CAF,exact_pycountry_name,False,CAF,ISO 3166-1 alpha-3,True
+Chad,TCD,exact_pycountry_name,False,TCD,ISO 3166-1 alpha-3,True
+Chile,CHL,exact_pycountry_name,False,CHL,ISO 3166-1 alpha-3,True
+"China, People's Republic of",CHN,explicit_reviewed_alias,False,CHN,ISO 3166-1 alpha-3,True
+Colombia,COL,exact_pycountry_name,False,COL,ISO 3166-1 alpha-3,True
+"Comoros, Union of the",COM,explicit_reviewed_alias,False,COM,ISO 3166-1 alpha-3,True
+"Congo, Democratic Republic of the",COD,explicit_alias,False,COD,ISO 3166-1 alpha-3,True
+"Congo, Republic of",COG,explicit_reviewed_alias,False,COG,ISO 3166-1 alpha-3,True
+Costa Rica,CRI,exact_pycountry_name,False,CRI,ISO 3166-1 alpha-3,True
+"Croatia, Republic of",HRV,explicit_reviewed_alias,False,HRV,ISO 3166-1 alpha-3,True
+"Curaçao, Kingdom of the Netherlands",CUW,explicit_reviewed_alias,False,CUW,ISO 3166-1 alpha-3,True
+Cyprus,CYP,exact_pycountry_name,False,CYP,ISO 3166-1 alpha-3,True
+Czech Republic,CZE,exact_pycountry_name,False,CZE,ISO 3166-1 alpha-3,True
+Côte d'Ivoire,CIV,exact_pycountry_name,False,CIV,ISO 3166-1 alpha-3,True
+Denmark,DNK,exact_pycountry_name,False,DNK,ISO 3166-1 alpha-3,True
+Djibouti,DJI,exact_pycountry_name,False,DJI,ISO 3166-1 alpha-3,True
+Dominica,DMA,exact_pycountry_name,False,DMA,ISO 3166-1 alpha-3,True
+Dominican Republic,DOM,exact_pycountry_name,False,DOM,ISO 3166-1 alpha-3,True
+Ecuador,ECU,exact_pycountry_name,False,ECU,ISO 3166-1 alpha-3,True
+"Egypt, Arab Republic of",EGY,explicit_reviewed_alias,False,EGY,ISO 3166-1 alpha-3,True
+El Salvador,SLV,exact_pycountry_name,False,SLV,ISO 3166-1 alpha-3,True
+"Equatorial Guinea, Republic of",GNQ,explicit_reviewed_alias,False,GNQ,ISO 3166-1 alpha-3,True
+"Estonia, Republic of",EST,explicit_reviewed_alias,False,EST,ISO 3166-1 alpha-3,True
+"Eswatini, Kingdom of",SWZ,explicit_reviewed_alias,False,SWZ,ISO 3166-1 alpha-3,True
+"Ethiopia, The Federal Democratic Republic of",ETH,explicit_reviewed_alias,False,ETH,ISO 3166-1 alpha-3,True
+"Fiji, Republic of",FJI,explicit_reviewed_alias,False,FJI,ISO 3166-1 alpha-3,True
+Finland,FIN,exact_pycountry_name,False,FIN,ISO 3166-1 alpha-3,True
+France,FRA,exact_pycountry_name,False,FRA,ISO 3166-1 alpha-3,True
+Gabon,GAB,exact_pycountry_name,False,GAB,ISO 3166-1 alpha-3,True
+"Gambia, The",GMB,explicit_alias,False,GMB,ISO 3166-1 alpha-3,True
+Georgia,GEO,exact_pycountry_name,False,GEO,ISO 3166-1 alpha-3,True
+Germany,DEU,exact_pycountry_name,False,DEU,ISO 3166-1 alpha-3,True
+Ghana,GHA,exact_pycountry_name,False,GHA,ISO 3166-1 alpha-3,True
+Greece,GRC,exact_pycountry_name,False,GRC,ISO 3166-1 alpha-3,True
+Grenada,GRD,exact_pycountry_name,False,GRD,ISO 3166-1 alpha-3,True
+Guatemala,GTM,exact_pycountry_name,False,GTM,ISO 3166-1 alpha-3,True
+Guinea,GIN,exact_pycountry_name,False,GIN,ISO 3166-1 alpha-3,True
+Guinea-Bissau,GNB,exact_pycountry_name,False,GNB,ISO 3166-1 alpha-3,True
+Guyana,GUY,exact_pycountry_name,False,GUY,ISO 3166-1 alpha-3,True
+Haiti,HTI,exact_pycountry_name,False,HTI,ISO 3166-1 alpha-3,True
+Honduras,HND,exact_pycountry_name,False,HND,ISO 3166-1 alpha-3,True
+"Hong Kong Special Administrative Region, People's Republic of China",HKG,explicit_reviewed_alias,False,HKG,ISO 3166-1 alpha-3,True
+Hungary,HUN,exact_pycountry_name,False,HUN,ISO 3166-1 alpha-3,True
+Iceland,ISL,exact_pycountry_name,False,ISL,ISO 3166-1 alpha-3,True
+India,IND,exact_pycountry_name,False,IND,ISO 3166-1 alpha-3,True
+Indonesia,IDN,exact_pycountry_name,False,IDN,ISO 3166-1 alpha-3,True
+"Iran, Islamic Republic of",IRN,exact_pycountry_name,False,IRN,ISO 3166-1 alpha-3,True
+Iraq,IRQ,exact_pycountry_name,False,IRQ,ISO 3166-1 alpha-3,True
+Ireland,IRL,exact_pycountry_name,False,IRL,ISO 3166-1 alpha-3,True
+Israel,ISR,exact_pycountry_name,False,ISR,ISO 3166-1 alpha-3,True
+Italy,ITA,exact_pycountry_name,False,ITA,ISO 3166-1 alpha-3,True
+Jamaica,JAM,exact_pycountry_name,False,JAM,ISO 3166-1 alpha-3,True
+Japan,JPN,exact_pycountry_name,False,JPN,ISO 3166-1 alpha-3,True
+Jordan,JOR,exact_pycountry_name,False,JOR,ISO 3166-1 alpha-3,True
+"Kazakhstan, Republic of",KAZ,explicit_reviewed_alias,False,KAZ,ISO 3166-1 alpha-3,True
+Kenya,KEN,exact_pycountry_name,False,KEN,ISO 3166-1 alpha-3,True
+Kiribati,KIR,exact_pycountry_name,False,KIR,ISO 3166-1 alpha-3,True
+"Korea, Republic of",KOR,exact_pycountry_name,False,KOR,ISO 3166-1 alpha-3,True
+"Kosovo, Republic of",,world_bank_statistical_code_wdi_verified,False,XKX,World Bank WB-3 statistical code; not official ISO3,True
+Kuwait,KWT,exact_pycountry_name,False,KWT,ISO 3166-1 alpha-3,True
+Kyrgyz Republic,KGZ,exact_pycountry_name,False,KGZ,ISO 3166-1 alpha-3,True
+Lao People's Democratic Republic,LAO,exact_pycountry_name,False,LAO,ISO 3166-1 alpha-3,True
+"Latvia, Republic of",LVA,explicit_reviewed_alias,False,LVA,ISO 3166-1 alpha-3,True
+Lebanon,LBN,exact_pycountry_name,False,LBN,ISO 3166-1 alpha-3,True
+"Lesotho, Kingdom of",LSO,explicit_reviewed_alias,False,LSO,ISO 3166-1 alpha-3,True
+Liberia,LBR,exact_pycountry_name,False,LBR,ISO 3166-1 alpha-3,True
+Libya,LBY,exact_pycountry_name,False,LBY,ISO 3166-1 alpha-3,True
+"Liechtenstein, Principality of",LIE,explicit_reviewed_alias,False,LIE,ISO 3166-1 alpha-3,True
+"Lithuania, Republic of",LTU,explicit_reviewed_alias,False,LTU,ISO 3166-1 alpha-3,True
+Luxembourg,LUX,exact_pycountry_name,False,LUX,ISO 3166-1 alpha-3,True
+"Macao Special Administrative Region, People's Republic of China",MAC,explicit_reviewed_alias,False,MAC,ISO 3166-1 alpha-3,True
+"Madagascar, Republic of",MDG,explicit_reviewed_alias,False,MDG,ISO 3166-1 alpha-3,True
+Malawi,MWI,exact_pycountry_name,False,MWI,ISO 3166-1 alpha-3,True
+Malaysia,MYS,exact_pycountry_name,False,MYS,ISO 3166-1 alpha-3,True
+Maldives,MDV,exact_pycountry_name,False,MDV,ISO 3166-1 alpha-3,True
+Mali,MLI,exact_pycountry_name,False,MLI,ISO 3166-1 alpha-3,True
+Malta,MLT,exact_pycountry_name,False,MLT,ISO 3166-1 alpha-3,True
+"Marshall Islands, Republic of the",MHL,explicit_reviewed_alias,False,MHL,ISO 3166-1 alpha-3,True
+"Mauritania, Islamic Republic of",MRT,explicit_reviewed_alias,False,MRT,ISO 3166-1 alpha-3,True
+Mauritius,MUS,exact_pycountry_name,False,MUS,ISO 3166-1 alpha-3,True
+Mexico,MEX,exact_pycountry_name,False,MEX,ISO 3166-1 alpha-3,True
+"Micronesia, Federated States of",FSM,exact_pycountry_name,False,FSM,ISO 3166-1 alpha-3,True
+"Moldova, Republic of",MDA,exact_pycountry_name,False,MDA,ISO 3166-1 alpha-3,True
+Monaco,MCO,exact_pycountry_name,False,MCO,ISO 3166-1 alpha-3,True
+Mongolia,MNG,exact_pycountry_name,False,MNG,ISO 3166-1 alpha-3,True
+Montenegro,MNE,exact_pycountry_name,False,MNE,ISO 3166-1 alpha-3,True
+"Montserrat, United Kingdom-British Overseas Territory",MSR,explicit_reviewed_alias,True,MSR,ISO 3166-1 alpha-3,False
+Morocco,MAR,exact_pycountry_name,False,MAR,ISO 3166-1 alpha-3,True
+"Mozambique, Republic of",MOZ,explicit_reviewed_alias,False,MOZ,ISO 3166-1 alpha-3,True
+Myanmar,MMR,exact_pycountry_name,False,MMR,ISO 3166-1 alpha-3,True
+Namibia,NAM,exact_pycountry_name,False,NAM,ISO 3166-1 alpha-3,True
+"Naoero, Republic of",NRU,explicit_reviewed_alias,False,NRU,ISO 3166-1 alpha-3,True
+Nepal,NPL,exact_pycountry_name,False,NPL,ISO 3166-1 alpha-3,True
+"Netherlands, The",NLD,explicit_reviewed_alias,False,NLD,ISO 3166-1 alpha-3,True
+New Zealand,NZL,exact_pycountry_name,False,NZL,ISO 3166-1 alpha-3,True
+Nicaragua,NIC,exact_pycountry_name,False,NIC,ISO 3166-1 alpha-3,True
+Niger,NER,exact_pycountry_name,False,NER,ISO 3166-1 alpha-3,True
+Nigeria,NGA,exact_pycountry_name,False,NGA,ISO 3166-1 alpha-3,True
+"North Macedonia, Republic of",MKD,explicit_reviewed_alias,False,MKD,ISO 3166-1 alpha-3,True
+Norway,NOR,exact_pycountry_name,False,NOR,ISO 3166-1 alpha-3,True
+Oman,OMN,exact_pycountry_name,False,OMN,ISO 3166-1 alpha-3,True
+Pakistan,PAK,exact_pycountry_name,False,PAK,ISO 3166-1 alpha-3,True
+"Palau, Republic of",PLW,explicit_reviewed_alias,False,PLW,ISO 3166-1 alpha-3,True
+Panama,PAN,exact_pycountry_name,False,PAN,ISO 3166-1 alpha-3,True
+Papua New Guinea,PNG,exact_pycountry_name,False,PNG,ISO 3166-1 alpha-3,True
+Paraguay,PRY,exact_pycountry_name,False,PRY,ISO 3166-1 alpha-3,True
+Peru,PER,exact_pycountry_name,False,PER,ISO 3166-1 alpha-3,True
+Philippines,PHL,exact_pycountry_name,False,PHL,ISO 3166-1 alpha-3,True
+"Poland, Republic of",POL,explicit_reviewed_alias,False,POL,ISO 3166-1 alpha-3,True
+Portugal,PRT,exact_pycountry_name,False,PRT,ISO 3166-1 alpha-3,True
+Qatar,QAT,exact_pycountry_name,False,QAT,ISO 3166-1 alpha-3,True
+Romania,ROU,exact_pycountry_name,False,ROU,ISO 3166-1 alpha-3,True
+Russian Federation,RUS,exact_pycountry_name,False,RUS,ISO 3166-1 alpha-3,True
+Rwanda,RWA,exact_pycountry_name,False,RWA,ISO 3166-1 alpha-3,True
+Samoa,WSM,exact_pycountry_name,False,WSM,ISO 3166-1 alpha-3,True
+"San Marino, Republic of",SMR,explicit_reviewed_alias,False,SMR,ISO 3166-1 alpha-3,True
+Saudi Arabia,SAU,exact_pycountry_name,False,SAU,ISO 3166-1 alpha-3,True
+Senegal,SEN,exact_pycountry_name,False,SEN,ISO 3166-1 alpha-3,True
+"Serbia, Republic of",SRB,explicit_reviewed_alias,False,SRB,ISO 3166-1 alpha-3,True
+Seychelles,SYC,exact_pycountry_name,False,SYC,ISO 3166-1 alpha-3,True
+Sierra Leone,SLE,exact_pycountry_name,False,SLE,ISO 3166-1 alpha-3,True
+Singapore,SGP,exact_pycountry_name,False,SGP,ISO 3166-1 alpha-3,True
+Slovak Republic,SVK,exact_pycountry_name,False,SVK,ISO 3166-1 alpha-3,True
+"Slovenia, Republic of",SVN,explicit_reviewed_alias,False,SVN,ISO 3166-1 alpha-3,True
+Solomon Islands,SLB,exact_pycountry_name,False,SLB,ISO 3166-1 alpha-3,True
+South Africa,ZAF,exact_pycountry_name,False,ZAF,ISO 3166-1 alpha-3,True
+"South Sudan, Republic of",SSD,explicit_reviewed_alias,False,SSD,ISO 3166-1 alpha-3,True
+Spain,ESP,exact_pycountry_name,False,ESP,ISO 3166-1 alpha-3,True
+Sri Lanka,LKA,exact_pycountry_name,False,LKA,ISO 3166-1 alpha-3,True
+St. Kitts and Nevis,KNA,explicit_reviewed_alias,False,KNA,ISO 3166-1 alpha-3,True
+St. Lucia,LCA,explicit_reviewed_alias,False,LCA,ISO 3166-1 alpha-3,True
+St. Vincent and the Grenadines,VCT,explicit_reviewed_alias,False,VCT,ISO 3166-1 alpha-3,True
+Sudan,SDN,exact_pycountry_name,False,SDN,ISO 3166-1 alpha-3,True
+Suriname,SUR,exact_pycountry_name,False,SUR,ISO 3166-1 alpha-3,True
+Sweden,SWE,exact_pycountry_name,False,SWE,ISO 3166-1 alpha-3,True
+Switzerland,CHE,exact_pycountry_name,False,CHE,ISO 3166-1 alpha-3,True
+Syrian Arab Republic,SYR,exact_pycountry_name,False,SYR,ISO 3166-1 alpha-3,True
+"São Tomé and Príncipe, Democratic Republic of",STP,explicit_reviewed_alias,False,STP,ISO 3166-1 alpha-3,True
+"Tajikistan, Republic of",TJK,explicit_reviewed_alias,False,TJK,ISO 3166-1 alpha-3,True
+"Tanzania, United Republic of",TZA,exact_pycountry_name,False,TZA,ISO 3166-1 alpha-3,True
+Thailand,THA,exact_pycountry_name,False,THA,ISO 3166-1 alpha-3,True
+"Timor-Leste, Democratic Republic of",TLS,explicit_reviewed_alias,False,TLS,ISO 3166-1 alpha-3,True
+Togo,TGO,exact_pycountry_name,False,TGO,ISO 3166-1 alpha-3,True
+Tonga,TON,exact_pycountry_name,False,TON,ISO 3166-1 alpha-3,True
+Trinidad and Tobago,TTO,exact_pycountry_name,False,TTO,ISO 3166-1 alpha-3,True
+Tunisia,TUN,exact_pycountry_name,False,TUN,ISO 3166-1 alpha-3,True
+"Türkiye, Republic of",TUR,explicit_reviewed_alias,False,TUR,ISO 3166-1 alpha-3,True
+Uganda,UGA,exact_pycountry_name,False,UGA,ISO 3166-1 alpha-3,True
+Ukraine,UKR,exact_pycountry_name,False,UKR,ISO 3166-1 alpha-3,True
+United Arab Emirates,ARE,exact_pycountry_name,False,ARE,ISO 3166-1 alpha-3,True
+United Kingdom,GBR,exact_pycountry_name,False,GBR,ISO 3166-1 alpha-3,True
+United States,USA,exact_pycountry_name,False,USA,ISO 3166-1 alpha-3,True
+Uruguay,URY,exact_pycountry_name,False,URY,ISO 3166-1 alpha-3,True
+"Uzbekistan, Republic of",UZB,explicit_reviewed_alias,False,UZB,ISO 3166-1 alpha-3,True
+Vanuatu,VUT,exact_pycountry_name,False,VUT,ISO 3166-1 alpha-3,True
+"Venezuela, República Bolivariana de",VEN,explicit_reviewed_alias,False,VEN,ISO 3166-1 alpha-3,True
+Vietnam,VNM,exact_pycountry_name,False,VNM,ISO 3166-1 alpha-3,True
+West Bank and Gaza,PSE,explicit_alias,False,PSE,ISO 3166-1 alpha-3,True
+"Yemen, Republic of",YEM,explicit_reviewed_alias,False,YEM,ISO 3166-1 alpha-3,True
+Zambia,ZMB,exact_pycountry_name,False,ZMB,ISO 3166-1 alpha-3,True
+Zimbabwe,ZWE,exact_pycountry_name,False,ZWE,ISO 3166-1 alpha-3,True

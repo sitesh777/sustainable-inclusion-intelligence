@@ -1,0 +1,4 @@
+feature,valid,missing,missing_percent,minimum,maximum,outside_expected_range
+nd_gain,5700,60,1.04,25.9593934060286,76.9505511475897,0
+vulnerability,5700,60,1.04,0.260903494354492,0.679182344944678,0
+readiness,5760,0,0.0,0.121505987208732,0.81516158549202,0

@@ -1,0 +1,4 @@
+dataset,rows,missing_score,status
+EPI 2026,177,21,processed country snapshot
+ND-GAIN latest per country,190,8,annual data retained with observation year
+IMF FAS latest available per country,189,9,country-level aggregate; year retained

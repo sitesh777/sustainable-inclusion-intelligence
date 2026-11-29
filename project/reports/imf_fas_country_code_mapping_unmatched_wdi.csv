@@ -1,0 +1,3 @@
+country_name_imf,iso3,mapping_method,review_required,country_code,code_standard,wdi_code_match
+"Anguilla, United Kingdom-British Overseas Territory",AIA,explicit_reviewed_alias,True,AIA,ISO 3166-1 alpha-3,False
+"Montserrat, United Kingdom-British Overseas Territory",MSR,explicit_reviewed_alias,True,MSR,ISO 3166-1 alpha-3,False

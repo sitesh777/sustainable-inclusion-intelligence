@@ -1,0 +1,41 @@
+{
+  "product": "SII individual assessment",
+  "generated_at": "2026-11-29T14:56:53.998Z",
+  "inputs": {
+    "female": 1,
+    "educ": 3,
+    "inc_q": 5,
+    "emp_in": 2,
+    "urbanicity": 2,
+    "age": 100
+  },
+  "result": {
+    "predictions": {
+      "has_account": {
+        "label": "Account ownership",
+        "probability": 0.9738275280224075
+      },
+      "formal_savings": {
+        "label": "Formal savings",
+        "probability": 0.4840101148595857
+      },
+      "formal_borrowing": {
+        "label": "Formal borrowing",
+        "probability": 0.1731575413905318
+      },
+      "uses_digital_payment": {
+        "label": "Digital payments",
+        "probability": 0.8966814903007894
+      }
+    },
+    "model_status": "preliminary baseline; probabilities are exploratory and not calibrated for decisions",
+    "inputs_retained": false
+  },
+  "score": {
+    "score": 16.8321,
+    "access_gap_component": 1.8321,
+    "green_context_component": 15,
+    "interpretation": "Higher score indicates greater sustainable inclusion opportunity/priority."
+  },
+  "limitations": "Exploratory baseline only. Not a credit score or lending decision."
+}

@@ -1,0 +1,12 @@
+check,status,details
+Required project files,PASS,12/12 present
+Raw/processed inventory,PASS,20 files inventoried
+Data dictionary,PASS,48 variables across 6 sources
+Source audit documentation,PASS,15/15 present; missing: []
+WDI structural integrity,PASS,"3255 rows, 217 codes, 2010–2024"
+IMF FAS processed panel,PASS,"2703 rows, 190 countries"
+IMF FAS source reconciliation,PASS,Zero value and missingness mismatches
+EPI processed snapshot,PASS,"177 countries, 63 scores"
+EPI source reconciliation,PASS,All 63 scores reconciled
+ND-GAIN processed panel,PASS,"2880 rows, 192 countries, 2010–2024"
+ND-GAIN source reconciliation,PASS,Zero source discrepancies

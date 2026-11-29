@@ -1,0 +1,13 @@
+source_variable,raw_response,respondent_count,percentage_unweighted
+account,1,101965,70.86
+account,0,41922,29.14
+fin17a,2,102133,70.98
+fin17a,1,40786,28.35
+fin17a,4,492,0.34
+fin17a,3,476,0.33
+fin22a,2,125384,87.14
+fin22a,1,17959,12.48
+fin22a,3,288,0.2
+fin22a,4,256,0.18
+anydigpayment,1,93362,64.89
+anydigpayment,0,50525,35.11

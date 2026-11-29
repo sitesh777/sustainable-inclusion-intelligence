@@ -1,0 +1,21 @@
+INDICATOR,SECTOR,COUNTERPARTY_SECTOR,TYPE_OF_TRANSFORMATION,UNIT,countries,country_years,distinct_series,first_year,last_year
+Active mobile money accounts,Not applicable,Not applicable,"Per 1,000 adults",Number,72,582,72,2010,2024
+Automated teller machines (ATMs),Not applicable,Not applicable,"Per 100,000 adults",Number,188,2617,188,2010,2024
+Borrowers,"Deposit-taking corporations, except the central bank",Not applicable,"Per 1,000 adults",Number,117,1447,117,2010,2024
+Borrowers,"Deposit-taking corporations, except the central bank",Households,"Per 1,000 adults",Number,95,1067,95,2010,2024
+Borrowers,All Microfinance institutions,Not applicable,"Per 1,000 adults",Number,68,769,68,2010,2024
+Borrowers,Credit unions and credit cooperatives,Not applicable,"Per 1,000 adults",Number,50,538,50,2010,2024
+Branches excluding headquarters,"Deposit-taking corporations, except the central bank",Not applicable,"Per 100,000 adults",Number,187,2650,187,2010,2024
+Branches excluding headquarters,All Microfinance institutions,Not applicable,"Per 100,000 adults",Number,88,1027,88,2010,2024
+Branches excluding headquarters,Credit unions and credit cooperatives,Not applicable,"Per 100,000 adults",Number,68,823,68,2010,2024
+Deposit accounts,"Deposit-taking corporations, except the central bank",Not applicable,"Per 1,000 adults",Number,146,1874,146,2010,2024
+Deposit accounts,"Deposit-taking corporations, except the central bank",Households,"Per 1,000 adults",Number,102,1158,102,2010,2024
+Deposit accounts,Credit unions and credit cooperatives,Not applicable,"Per 1,000 adults",Number,56,608,56,2010,2024
+Depositors,"Deposit-taking corporations, except the central bank",Not applicable,"Per 1,000 adults",Number,108,1340,108,2010,2024
+Depositors,"Deposit-taking corporations, except the central bank",Households,"Per 1,000 adults",Number,77,832,77,2010,2024
+Depositors,Credit unions and credit cooperatives,Not applicable,"Per 1,000 adults",Number,47,518,47,2010,2024
+Loan accounts,"Deposit-taking corporations, except the central bank",Not applicable,"Per 1,000 adults",Number,134,1639,134,2010,2024
+Loan accounts,"Deposit-taking corporations, except the central bank",Households,"Per 1,000 adults",Number,107,1191,107,2010,2024
+Loan accounts,All Microfinance institutions,Households,"Per 1,000 adults",Number,69,784,69,2010,2024
+Loan accounts,Credit unions and credit cooperatives,Not applicable,"Per 1,000 adults",Number,47,509,47,2010,2024
+Mobile money transactions (during the reference year),Not applicable,Not applicable,"Per 1,000 adults",Number,88,757,88,2010,2024

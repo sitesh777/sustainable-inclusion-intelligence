@@ -1,0 +1,73 @@
+{
+  "generated_at_utc": "2026-11-29T22:32:07.121342+00:00",
+  "assets": [
+    {
+      "path": "models/findex/has_account_logistic_baseline.joblib",
+      "source": "models/findex/has_account_logistic_baseline.joblib",
+      "bytes": 1963,
+      "sha256": "c56edc9db961f6154421c7da5fb02cb134b8587073c8d892ee4137ecdbe99fed"
+    },
+    {
+      "path": "models/findex/formal_savings_logistic_baseline.joblib",
+      "source": "models/findex/formal_savings_logistic_baseline.joblib",
+      "bytes": 1970,
+      "sha256": "e465b87247e9efafbdfa5b5484ad7ad5c51d67bdbf675bac3408d13a6de72aab"
+    },
+    {
+      "path": "models/findex/formal_borrowing_logistic_baseline.joblib",
+      "source": "models/findex/formal_borrowing_logistic_baseline.joblib",
+      "bytes": 1966,
+      "sha256": "9631458317c312a732cb3d453c07af0e6fdfaffab76e13736ba9fe4bd2209a66"
+    },
+    {
+      "path": "models/findex/uses_digital_payment_logistic_baseline.joblib",
+      "source": "models/findex/uses_digital_payment_logistic_baseline.joblib",
+      "bytes": 1968,
+      "sha256": "0d196750b8ffbf452b7da8c7b799bc9dcad519347e3cd556b59c120cc373343e"
+    },
+    {
+      "path": "data/processed/environmental_indices/epi_2026_country_scores.csv",
+      "source": "data/processed/environmental_indices/epi_2026_country_scores.csv",
+      "bytes": 64151,
+      "sha256": "9285e0193987c2fe64f52080447e3fe227c3aa656e9210c30c750c043a2b923e"
+    },
+    {
+      "path": "data/processed/environmental_indices/ndgain_country_year_2010_2024.csv",
+      "source": "data/processed/environmental_indices/ndgain_country_year_2010_2024.csv",
+      "bytes": 224856,
+      "sha256": "390d0a139b76d60a555d456ca82f57f194046a8a42a05540668ed1e4e99d5cc4"
+    },
+    {
+      "path": "data/processed/imf_fas/imf_fas_sii_country_year_2010_2024.csv",
+      "source": "data/processed/imf_fas/imf_fas_sii_country_year_2010_2024.csv",
+      "bytes": 421124,
+      "sha256": "710820824dd9ba69113b8f934efa6eb9bf850d46fa760e56d09a3e881b786c66"
+    },
+    {
+      "path": "data/processed/global_findex/findex_country_aggregates.csv",
+      "source": "data/processed/global_findex/findex_country_aggregates.csv",
+      "bytes": 5411,
+      "sha256": "f244762df6d5155d347405c564ccf0d1d0a9a626e966d0dd348bcc6cf7416b6d"
+    },
+    {
+      "path": "model_metrics.json",
+      "source": "models/findex/model_metrics.json",
+      "bytes": 17659,
+      "sha256": "80da81a0928c02e27d4079b39330a65fe3e5c66647770b0a2faa70ca30fd097d"
+    },
+    {
+      "path": "explanation_reference.json",
+      "source": "models/findex/explanation_reference.json",
+      "bytes": 8851,
+      "sha256": "e6bec9831e592131a3ebf5d6b1899bac89d193e81d1b89777e9862f00c61dc0f"
+    },
+    {
+      "path": "business_aggregate.csv",
+      "source": "data/raw/enterprise_surveys/aggregate/indicators_long_view_November_11_2024.csv",
+      "rows": 91957,
+      "bytes": 7118904,
+      "sha256": "014bdbec6566f2333018e1eb320e7220def9bf39dad51003e96eacb8e480e39b",
+      "aggregation_level": "country-survey aggregate"
+    }
+  ]
+}

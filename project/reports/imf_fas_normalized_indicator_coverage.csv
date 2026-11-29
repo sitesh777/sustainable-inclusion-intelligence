@@ -1,0 +1,9 @@
+INDICATOR,TYPE_OF_TRANSFORMATION,UNIT,countries,observations,first_year,last_year
+Active mobile money accounts,"Per 1,000 adults",Number,72,582,2010,2024
+Automated teller machines (ATMs),"Per 100,000 adults",Number,188,2617,2010,2024
+Borrowers,"Per 1,000 adults",Number,139,5402,2010,2024
+Branches excluding headquarters,"Per 100,000 adults",Number,188,4500,2010,2024
+Deposit accounts,"Per 1,000 adults",Number,153,4621,2010,2024
+Depositors,"Per 1,000 adults",Number,119,3529,2010,2024
+Loan accounts,"Per 1,000 adults",Number,153,5705,2010,2024
+Mobile money transactions (during the reference year),"Per 1,000 adults",Number,88,757,2010,2024

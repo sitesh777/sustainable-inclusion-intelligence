@@ -1,0 +1,110 @@
+{
+  "name": "Sustainable Inclusion Index",
+  "version": "2.0.0",
+  "description": "Transparent indicative country composite with two documented sub-indices: financial access (infrastructure and observed survey usage) and sustainability (environmental performance and climate readiness). Not an official ranking.",
+  "scale": "0-100 percentile composite",
+  "require_complete": true,
+  "weights_note": "Every component is percentile-normalised across the countries where it is observed and combined with explicit weights that sum to 1.0 inside each sub-index. The composite combines the sub-index scores with the explicit composite weights. A country receives a score only when every headline component is observed, so nothing is imputed.",
+  "composite": {
+    "key": "sii",
+    "label": "SII index",
+    "field": "sii_index",
+    "description": "Financial access and sustainability, each scored 0-100, combined with explicit weights.",
+    "weights": {
+      "financial_access": 0.5,
+      "sustainability": 0.5
+    }
+  },
+  "sub_indices": [
+    {
+      "key": "financial_access",
+      "label": "Financial Access",
+      "field": "financial_access_index",
+      "description": "Bank and ATM infrastructure plus the survey-weighted share of adults with an account, aggregated descriptively from Findex microdata. No model prediction is used.",
+      "components": [
+        {
+          "key": "branches",
+          "field": "branches_per_100k_adults",
+          "label": "Bank branch access",
+          "unit": "branches per 100k adults",
+          "source": "IMF Financial Access Survey (latest available year)",
+          "direction": "higher",
+          "weight": 0.4
+        },
+        {
+          "key": "atms",
+          "field": "atms_per_100k_adults",
+          "label": "ATM access",
+          "unit": "ATMs per 100k adults",
+          "source": "IMF Financial Access Survey (latest available year)",
+          "direction": "higher",
+          "weight": 0.25
+        },
+        {
+          "key": "account_ownership",
+          "field": "account_ownership_pct",
+          "label": "Account ownership",
+          "unit": "% of adults with an account",
+          "source": "Global Findex 2025 (2024 fieldwork), survey-weighted country share",
+          "direction": "higher",
+          "weight": 0.35
+        }
+      ]
+    },
+    {
+      "key": "sustainability",
+      "label": "Sustainability",
+      "field": "sustainability_index",
+      "description": "Environmental performance and climate readiness, with vulnerability inverted so higher is better.",
+      "components": [
+        {
+          "key": "epi",
+          "field": "epi_score",
+          "label": "Environmental performance",
+          "unit": "EPI score",
+          "source": "Environmental Performance Index 2026 snapshot",
+          "direction": "higher",
+          "weight": 0.4
+        },
+        {
+          "key": "readiness",
+          "field": "readiness",
+          "label": "Climate readiness",
+          "unit": "ND-GAIN readiness",
+          "source": "ND-GAIN, latest available year per country",
+          "direction": "higher",
+          "weight": 0.35
+        },
+        {
+          "key": "vulnerability",
+          "field": "vulnerability",
+          "label": "Climate vulnerability (inverted)",
+          "unit": "ND-GAIN vulnerability",
+          "source": "ND-GAIN, latest available year per country",
+          "direction": "lower",
+          "weight": 0.25
+        }
+      ]
+    }
+  ],
+  "supplementary_components": [
+    {
+      "key": "digital_payments",
+      "field": "digital_payment_pct",
+      "label": "Digital payment use",
+      "unit": "% of adults who made or received a digital payment",
+      "source": "Global Findex 2025 (2024 fieldwork), survey-weighted country share",
+      "direction": "higher",
+      "sub_index": "financial_access",
+      "weight_in_sensitivity": 0.2,
+      "note": "Reported and analysed, but not in the headline weights: the digital-payment module was not fielded in every economy, so requiring it would systematically drop countries that do have account data. The sensitivity block reports what happens when it is required."
+    }
+  ],
+  "sensitivity": {
+    "perturbation": 0.5
+  },
+  "tiers": {
+    "labels": ["top", "upper-mid", "lower-mid", "bottom"],
+    "definition": "Quartiles of the rank over scored countries: the top quarter of ranks is 'top', the next quarter 'upper-mid', then 'lower-mid', and the lowest quarter 'bottom'."
+  }
+}

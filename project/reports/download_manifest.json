@@ -1,0 +1,24 @@
+[
+  {
+    "source": "World Development Indicators",
+    "url": "https://api.worldbank.org/v2/",
+    "local_path": "C:\\Users\\saura\\OneDrive\\Desktop\\SII_Phase2_Starter\\project\\data\\raw\\wdi\\wdi_country_year_2010_2024.csv",
+    "downloaded_at_utc": "2026-11-29T10:05:30.167150+00:00",
+    "retrieval_method": "wbgapi",
+    "indicator_codes": {
+      "gdp_per_capita_current_usd": "NY.GDP.PCAP.CD",
+      "internet_users_pct_population": "IT.NET.USER.ZS",
+      "mobile_subscriptions_per_100_people": "IT.CEL.SETS.P2",
+      "renewable_energy_pct_final_consumption": "EG.FEC.RNEW.ZS",
+      "co2e_emissions_ex_lulucf_t_per_capita": "EN.GHG.CO2.PC.CE.AR5",
+      "energy_intensity_mj_per_2021_ppp_gdp": "EG.EGY.PRIM.PP.KD",
+      "urban_population_pct": "SP.URB.TOTL.IN.ZS",
+      "rural_population_pct": "SP.RUR.TOTL.ZS",
+      "adult_literacy_rate_pct": "SE.ADT.LITR.ZS"
+    },
+    "start_year": 2010,
+    "end_year": 2024,
+    "rows": 3255,
+    "columns": 11
+  }
+]

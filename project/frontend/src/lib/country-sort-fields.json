@@ -1,0 +1,17 @@
+{
+  "default": "country_name",
+  "fields": [
+    "country_name",
+    "iso3",
+    "sii_rank",
+    "epi_score",
+    "nd_gain",
+    "vulnerability",
+    "readiness",
+    "fas_year",
+    "branches_per_100k_adults",
+    "atms_per_100k_adults",
+    "financial_access_index",
+    "sustainability_index"
+  ]
+}

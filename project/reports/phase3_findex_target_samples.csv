@@ -1,0 +1,5 @@
+target,observations,countries,positive,negative,target_excluded_or_missing
+has_account,144090,140,106312,37778,0
+formal_savings,102261,98,22877,79384,41829
+formal_borrowing,102644,98,10457,92187,41446
+uses_digital_payment,102954,98,57753,45201,41136

@@ -1,0 +1,33 @@
+EPI 2026 WORKBOOK INVENTORY
+Source file: data\raw\environmental_indices\epi\EPI_2026_Scores_Trends_Ranks.xlsx
+Sheet names: ['README', 'data']
+
+SHEET: README
+Rows: 64
+Columns: 9
+Preview:
+           Type TLA                        Component NaN      Columns                                                                          Meaning NaN                Notes                                                                                                                                                            NaN
+            EPI EPI  Environmental Performance Index NaN          iso                                                  ISO 3166-1 alpha-3 country code NaN                  TLA                                                                                                                                      three-letter abbreviation
+PolicyObjective ECO               Ecosystem Vitality NaN      country                                                                     Country name NaN Difference in scores                                                                         Actual years for most recent and change periods are detailed in the Technical Appendix
+  IssueCategory FOR                          Forests NaN      TLA.new                                                    Scores using most recent data NaN          World score World scores are based on aggregation and scoring of underlying data for most indicators, except WWT and SMW, which are based on population-weighted averages.
+      Indicator TCL                  Tree cover loss NaN      TLA.chg Difference in score between most recent data and data ≤10 years prior (see note) NaN                  NaN                                                                                                                                                            NaN
+      Indicator KFL      Tree cover loss within KBAs NaN     TLA.rank                            World rank among applicable countries in the 2026 EPI NaN                  NaN                                                                                                                                                            NaN
+  IssueCategory GRS                       Grasslands NaN TLA.rgn.mean                        Mean score for EPI region (equal weight to every country) NaN                  NaN                                                                                                                                                            NaN
+      Indicator GEL             Grassland conversion NaN TLA.rgn.rank                                                   Country rank within EPI region NaN                  NaN                                                                                                                                                            NaN
+      Indicator KGL Grassland conversion within KBAs NaN TLA.wld.mean                                                           World score (see note) NaN                  NaN                                                                                                                                                            NaN
+  IssueCategory FSH                        Fisheries NaN        EPI.#                                          The nine countries closest in EPI score NaN                  NaN                                                                                                                                                            NaN
+
+SHEET: data
+Rows: 178
+Columns: 422
+Preview:
+iso           country EPI.new HLT.new AIR.new PMD.new HFD.new OZD.new NOD.new COE.new SOE.new VOE.new
+AFG       Afghanistan   33.14   24.66   24.44   40.18    4.86   20.28   65.61   49.72   59.17    36.6
+ALB           Albania   49.22   48.67   37.37   32.07   38.77   60.79   60.26   62.46   44.85    46.1
+DZA           Algeria   42.74   50.96   54.83   14.37     100   29.89   47.85    44.5   25.62   29.18
+AGO            Angola   39.46   24.93   19.45   18.77   17.19   26.62   35.63   38.66   58.66    8.41
+ATG Antigua & Barbuda   48.04   66.07   68.52   54.22   80.05     100   34.12    82.5   66.15   89.23
+ARG         Argentina   46.06   66.35   64.89   33.61     100    49.5   29.12   64.07   68.45   16.96
+ARM           Armenia   43.05   43.63   40.24    9.51   69.21   47.22   64.37    58.6   36.36   42.91
+AUS         Australia    59.4   87.76   88.93   88.78   97.41   71.06   16.85   82.52   41.68   18.13
+AUT           Austria    66.8      79   72.78   65.21   85.38   39.25   49.28   55.95   61.12   49.86

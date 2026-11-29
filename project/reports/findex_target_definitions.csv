@@ -1,0 +1,5 @@
+ml_target,source_column,meaning,positive_value,negative_value,missing_value,decision
+has_account,account,Owns a financial institution or mobile money account,1,0 (No/DK/Ref),None in supplied CSV,Primary account ownership target
+formal_savings,fin17a,Saved using a bank or similar financial institution,1,2,"3, 4 and system missing",Recode 1 to 1 and 2 to 0; preserve others as missing
+formal_borrowing,fin22a,Borrowed from a bank or similar financial institution,1,2,"3, 4 and system missing",Recode 1 to 1 and 2 to 0; preserve others as missing
+uses_digital_payment,anydigpayment,Made or received a digital payment,1,0 (No/DK/Ref),System missing,Use official binary indicator; preserve system missing

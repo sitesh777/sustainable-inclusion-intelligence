@@ -1,0 +1,178 @@
+iso,country,wdi_match,status
+AFG,Afghanistan,True,present_in_wdi
+ALB,Albania,True,present_in_wdi
+DZA,Algeria,True,present_in_wdi
+AGO,Angola,True,present_in_wdi
+ATG,Antigua & Barbuda,True,present_in_wdi
+ARG,Argentina,True,present_in_wdi
+ARM,Armenia,True,present_in_wdi
+AUS,Australia,True,present_in_wdi
+AUT,Austria,True,present_in_wdi
+AZE,Azerbaijan,True,present_in_wdi
+BHS,Bahamas,True,present_in_wdi
+BHR,Bahrain,True,present_in_wdi
+BGD,Bangladesh,True,present_in_wdi
+BRB,Barbados,True,present_in_wdi
+BLR,Belarus,True,present_in_wdi
+BEL,Belgium,True,present_in_wdi
+BLZ,Belize,True,present_in_wdi
+BEN,Benin,True,present_in_wdi
+BTN,Bhutan,True,present_in_wdi
+BOL,Bolivia,True,present_in_wdi
+BIH,Bosnia & Herzegovina,True,present_in_wdi
+BWA,Botswana,True,present_in_wdi
+BRA,Brazil,True,present_in_wdi
+BRN,Brunei Darussalam,True,present_in_wdi
+BGR,Bulgaria,True,present_in_wdi
+BFA,Burkina Faso,True,present_in_wdi
+BDI,Burundi,True,present_in_wdi
+CPV,Cabo Verde,True,present_in_wdi
+KHM,Cambodia,True,present_in_wdi
+CMR,Cameroon,True,present_in_wdi
+CAN,Canada,True,present_in_wdi
+CAF,Central African Rep.,True,present_in_wdi
+TCD,Chad,True,present_in_wdi
+CHL,Chile,True,present_in_wdi
+CHN,China,True,present_in_wdi
+COL,Colombia,True,present_in_wdi
+COM,Comoros,True,present_in_wdi
+CRI,Costa Rica,True,present_in_wdi
+CIV,Côte d'Ivoire,True,present_in_wdi
+HRV,Croatia,True,present_in_wdi
+CYP,Cyprus,True,present_in_wdi
+CZE,Czechia,True,present_in_wdi
+COD,Dem. Rep. Congo,True,present_in_wdi
+DNK,Denmark,True,present_in_wdi
+DJI,Djibouti,True,present_in_wdi
+DMA,Dominica,True,present_in_wdi
+DOM,Dominican Republic,True,present_in_wdi
+ECU,Ecuador,True,present_in_wdi
+EGY,Egypt,True,present_in_wdi
+SLV,El Salvador,True,present_in_wdi
+GNQ,Equatorial Guinea,True,present_in_wdi
+EST,Estonia,True,present_in_wdi
+SWZ,Eswatini,True,present_in_wdi
+ETH,Ethiopia,True,present_in_wdi
+FJI,Fiji,True,present_in_wdi
+FIN,Finland,True,present_in_wdi
+FRA,France,True,present_in_wdi
+GAB,Gabon,True,present_in_wdi
+GMB,Gambia,True,present_in_wdi
+GEO,Georgia,True,present_in_wdi
+DEU,Germany,True,present_in_wdi
+GHA,Ghana,True,present_in_wdi
+GRC,Greece,True,present_in_wdi
+GRD,Grenada,True,present_in_wdi
+GTM,Guatemala,True,present_in_wdi
+GIN,Guinea,True,present_in_wdi
+GNB,Guinea-Bissau,True,present_in_wdi
+GUY,Guyana,True,present_in_wdi
+HTI,Haiti,True,present_in_wdi
+HND,Honduras,True,present_in_wdi
+HUN,Hungary,True,present_in_wdi
+ISL,Iceland,True,present_in_wdi
+IND,India,True,present_in_wdi
+IDN,Indonesia,True,present_in_wdi
+IRN,Iran,True,present_in_wdi
+IRQ,Iraq,True,present_in_wdi
+IRL,Ireland,True,present_in_wdi
+ISR,Israel,True,present_in_wdi
+ITA,Italy,True,present_in_wdi
+JAM,Jamaica,True,present_in_wdi
+JPN,Japan,True,present_in_wdi
+JOR,Jordan,True,present_in_wdi
+KAZ,Kazakhstan,True,present_in_wdi
+KEN,Kenya,True,present_in_wdi
+KIR,Kiribati,True,present_in_wdi
+KWT,Kuwait,True,present_in_wdi
+KGZ,Kyrgyzstan,True,present_in_wdi
+LAO,Laos,True,present_in_wdi
+LVA,Latvia,True,present_in_wdi
+LBN,Lebanon,True,present_in_wdi
+LSO,Lesotho,True,present_in_wdi
+LBR,Liberia,True,present_in_wdi
+LTU,Lithuania,True,present_in_wdi
+LUX,Luxembourg,True,present_in_wdi
+MDG,Madagascar,True,present_in_wdi
+MWI,Malawi,True,present_in_wdi
+MYS,Malaysia,True,present_in_wdi
+MDV,Maldives,True,present_in_wdi
+MLI,Mali,True,present_in_wdi
+MLT,Malta,True,present_in_wdi
+MRT,Mauritania,True,present_in_wdi
+MUS,Mauritius,True,present_in_wdi
+MEX,Mexico,True,present_in_wdi
+MDA,Moldova,True,present_in_wdi
+MNG,Mongolia,True,present_in_wdi
+MNE,Montenegro,True,present_in_wdi
+MAR,Morocco,True,present_in_wdi
+MOZ,Mozambique,True,present_in_wdi
+MMR,Myanmar,True,present_in_wdi
+NAM,Namibia,True,present_in_wdi
+NPL,Nepal,True,present_in_wdi
+NLD,Netherlands,True,present_in_wdi
+NZL,New Zealand,True,present_in_wdi
+NIC,Nicaragua,True,present_in_wdi
+NER,Niger,True,present_in_wdi
+NGA,Nigeria,True,present_in_wdi
+MKD,North Macedonia,True,present_in_wdi
+NOR,Norway,True,present_in_wdi
+OMN,Oman,True,present_in_wdi
+PAK,Pakistan,True,present_in_wdi
+PLW,Palau,True,present_in_wdi
+PAN,Panama,True,present_in_wdi
+PNG,Papua New Guinea,True,present_in_wdi
+PRY,Paraguay,True,present_in_wdi
+PER,Peru,True,present_in_wdi
+PHL,Philippines,True,present_in_wdi
+POL,Poland,True,present_in_wdi
+PRT,Portugal,True,present_in_wdi
+QAT,Qatar,True,present_in_wdi
+COG,Republic of Congo,True,present_in_wdi
+ROU,Romania,True,present_in_wdi
+RUS,Russia,True,present_in_wdi
+RWA,Rwanda,True,present_in_wdi
+KNA,Saint Kitts & Nevis,True,present_in_wdi
+LCA,Saint Lucia,True,present_in_wdi
+WSM,Samoa,True,present_in_wdi
+STP,São Tomé & Príncipe,True,present_in_wdi
+SAU,Saudi Arabia,True,present_in_wdi
+SEN,Senegal,True,present_in_wdi
+SRB,Serbia,True,present_in_wdi
+SYC,Seychelles,True,present_in_wdi
+SLE,Sierra Leone,True,present_in_wdi
+SGP,Singapore,True,present_in_wdi
+SVK,Slovakia,True,present_in_wdi
+SVN,Slovenia,True,present_in_wdi
+SLB,Solomon Islands,True,present_in_wdi
+ZAF,South Africa,True,present_in_wdi
+KOR,South Korea,True,present_in_wdi
+ESP,Spain,True,present_in_wdi
+LKA,Sri Lanka,True,present_in_wdi
+VCT,St. Vincent & the Gren.,True,present_in_wdi
+SDN,Sudan,True,present_in_wdi
+SUR,Suriname,True,present_in_wdi
+SWE,Sweden,True,present_in_wdi
+CHE,Switzerland,True,present_in_wdi
+TWN,Taiwan,False,not_in_selected_wdi_extract
+TJK,Tajikistan,True,present_in_wdi
+TZA,Tanzania,True,present_in_wdi
+THA,Thailand,True,present_in_wdi
+TLS,Timor-Leste,True,present_in_wdi
+TGO,Togo,True,present_in_wdi
+TON,Tonga,True,present_in_wdi
+TTO,Trinidad & Tobago,True,present_in_wdi
+TUN,Tunisia,True,present_in_wdi
+TUR,Türkiye,True,present_in_wdi
+TKM,Turkmenistan,True,present_in_wdi
+UGA,Uganda,True,present_in_wdi
+UKR,Ukraine,True,present_in_wdi
+ARE,United Arab Emirates,True,present_in_wdi
+GBR,United Kingdom,True,present_in_wdi
+USA,United States,True,present_in_wdi
+URY,Uruguay,True,present_in_wdi
+UZB,Uzbekistan,True,present_in_wdi
+VUT,Vanuatu,True,present_in_wdi
+VNM,Viet Nam,True,present_in_wdi
+ZMB,Zambia,True,present_in_wdi
+ZWE,Zimbabwe,True,present_in_wdi

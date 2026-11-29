@@ -1,0 +1,21 @@
+relative_path,collection,file_type,size_bytes,rows,columns,sheets,zip_file_count,zip_uncompressed_bytes,inspection_status
+data\raw\.gitkeep,data/raw,,0,,,,,,file identified only
+data\raw\enterprise_surveys\aggregate\indicators_long_view_November_11_2024.csv,data/raw,.csv,88976891,1048576.0,12.0,,,,read successfully (latin1)
+data\raw\enterprise_surveys\documentation\Indicator and Topic Names (1).xls,data/raw,.xls,156182,,,Indicators: 241 rows x 10 columns | Topics: 16 rows x 7 columns | LabelOrder: 76 rows x 4 columns,,,workbook inspected
+data\raw\environmental_indices\epi\EPI_2026_Scores_Trends_Ranks.xlsx,data/raw,.xlsx,460464,,,README: 63 rows x 9 columns | data: 177 rows x 422 columns,,,workbook inspected
+data\raw\environmental_indices\nd_gain\core\gain.csv,data/raw,.csv,100043,192.0,32.0,,,,read successfully (utf-8-sig)
+data\raw\environmental_indices\nd_gain\core\readiness.csv,data/raw,.csv,106813,192.0,32.0,,,,read successfully (utf-8-sig)
+data\raw\environmental_indices\nd_gain\core\vulnerability.csv,data/raw,.csv,105771,192.0,32.0,,,,read successfully (utf-8-sig)
+data\raw\environmental_indices\nd_gain\NDGAIN_CountryIndex_2026.zip,data/raw,.zip,4910250,,,,220.0,14472364.0,archive listing inspected
+data\raw\global_findex\2021\extracted\WLD_2021_FINDEX_v03_M.csv,data/raw,.csv,40318176,143887.0,128.0,,,,read successfully (cp1252)
+data\raw\global_findex\2021\RR_WLD_2026_571 (1).zip,data/raw,.zip,645270216,,,,2628.0,644035840.0,archive listing inspected
+data\raw\global_findex\documentation\indicator_mapping_by_economy.xlsx,data/raw,.xlsx,25525,,,Findex: 117 rows x 4 columns | Connectivity: 60 rows x 4 columns,,,workbook inspected
+data\raw\global_findex\extracted\findex_microdata_2025_labelled_update112425.csv,data/raw,.csv,50424392,144090.0,199.0,,,,read successfully (utf-8-sig)
+data\raw\global_findex\WLD_2024_FINDEX_v02_M_CSV.zip,data/raw,.zip,8599960,,,,1.0,50424392.0,archive listing inspected
+data\raw\imf_fas\dataset_2026-11-29T10_28_11.429459231Z_DEFAULT_INTEGRATION_IMF.STA_FAS_9.0.0.csv,data/raw,.csv,11457500,32482.0,34.0,,,,read successfully (utf-8-sig)
+data\raw\wdi\wdi_country_year_2010_2024.csv,data/raw,.csv,367591,3255.0,11.0,,,,read successfully (utf-8-sig)
+data\processed\.gitkeep,data/processed,,0,,,,,,file identified only
+data\processed\environmental_indices\epi_2026_country_scores.csv,data/processed,.csv,64151,177.0,65.0,,,,read successfully (utf-8-sig)
+data\processed\environmental_indices\ndgain_country_year_1995_2024.csv,data/processed,.csv,420947,5760.0,6.0,,,,read successfully (utf-8-sig)
+data\processed\environmental_indices\ndgain_country_year_2010_2024.csv,data/processed,.csv,224856,2880.0,7.0,,,,read successfully (utf-8-sig)
+data\processed\imf_fas\imf_fas_sii_country_year_2010_2024.csv,data/processed,.csv,421124,2703.0,14.0,,,,read successfully (utf-8-sig)

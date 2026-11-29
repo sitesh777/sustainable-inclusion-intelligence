@@ -1,0 +1,196 @@
+country_name_imf,iso3,mapping_method,review_required
+"Afghanistan, Islamic Republic of",AFG,explicit_reviewed_alias,False
+Albania,ALB,exact_pycountry_name,False
+Algeria,DZA,exact_pycountry_name,False
+"Andorra, Principality of",AND,explicit_reviewed_alias,False
+Angola,AGO,exact_pycountry_name,False
+"Anguilla, United Kingdom-British Overseas Territory",AIA,explicit_reviewed_alias,False
+Antigua and Barbuda,ATG,exact_pycountry_name,False
+Argentina,ARG,exact_pycountry_name,False
+"Armenia, Republic of",ARM,explicit_reviewed_alias,False
+"Aruba, Kingdom of the Netherlands",ABW,explicit_reviewed_alias,False
+Australia,AUS,exact_pycountry_name,False
+Austria,AUT,exact_pycountry_name,False
+"Azerbaijan, Republic of",AZE,explicit_reviewed_alias,False
+"Bahamas, The",BHS,explicit_alias,False
+"Bahrain, Kingdom of",BHR,explicit_reviewed_alias,False
+Bangladesh,BGD,exact_pycountry_name,False
+Barbados,BRB,exact_pycountry_name,False
+"Belarus, Republic of",BLR,explicit_reviewed_alias,False
+Belgium,BEL,exact_pycountry_name,False
+Belize,BLZ,exact_pycountry_name,False
+Benin,BEN,exact_pycountry_name,False
+Bhutan,BTN,exact_pycountry_name,False
+Bolivia,BOL,exact_pycountry_name,False
+Bosnia and Herzegovina,BIH,exact_pycountry_name,False
+Botswana,BWA,exact_pycountry_name,False
+Brazil,BRA,exact_pycountry_name,False
+Brunei Darussalam,BRN,exact_pycountry_name,False
+Bulgaria,BGR,exact_pycountry_name,False
+Burkina Faso,BFA,exact_pycountry_name,False
+Burundi,BDI,exact_pycountry_name,False
+Cabo Verde,CPV,exact_pycountry_name,False
+Cambodia,KHM,exact_pycountry_name,False
+Cameroon,CMR,exact_pycountry_name,False
+Canada,CAN,exact_pycountry_name,False
+Central African Republic,CAF,exact_pycountry_name,False
+Chad,TCD,exact_pycountry_name,False
+Chile,CHL,exact_pycountry_name,False
+"China, People's Republic of",CHN,explicit_reviewed_alias,False
+Colombia,COL,exact_pycountry_name,False
+"Comoros, Union of the",COM,explicit_reviewed_alias,False
+"Congo, Democratic Republic of the",COD,explicit_alias,False
+"Congo, Republic of",COG,explicit_reviewed_alias,False
+Costa Rica,CRI,exact_pycountry_name,False
+"Croatia, Republic of",HRV,explicit_reviewed_alias,False
+"Curaçao, Kingdom of the Netherlands",CUW,explicit_reviewed_alias,False
+Cyprus,CYP,exact_pycountry_name,False
+Czech Republic,CZE,exact_pycountry_name,False
+Côte d'Ivoire,CIV,exact_pycountry_name,False
+Denmark,DNK,exact_pycountry_name,False
+Djibouti,DJI,exact_pycountry_name,False
+Dominica,DMA,exact_pycountry_name,False
+Dominican Republic,DOM,exact_pycountry_name,False
+Ecuador,ECU,exact_pycountry_name,False
+"Egypt, Arab Republic of",EGY,explicit_reviewed_alias,False
+El Salvador,SLV,exact_pycountry_name,False
+"Equatorial Guinea, Republic of",GNQ,explicit_reviewed_alias,False
+"Estonia, Republic of",EST,explicit_reviewed_alias,False
+"Eswatini, Kingdom of",SWZ,explicit_reviewed_alias,False
+"Ethiopia, The Federal Democratic Republic of",ETH,explicit_reviewed_alias,False
+"Fiji, Republic of",FJI,explicit_reviewed_alias,False
+Finland,FIN,exact_pycountry_name,False
+France,FRA,exact_pycountry_name,False
+Gabon,GAB,exact_pycountry_name,False
+"Gambia, The",GMB,explicit_alias,False
+Georgia,GEO,exact_pycountry_name,False
+Germany,DEU,exact_pycountry_name,False
+Ghana,GHA,exact_pycountry_name,False
+Greece,GRC,exact_pycountry_name,False
+Grenada,GRD,exact_pycountry_name,False
+Guatemala,GTM,exact_pycountry_name,False
+Guinea,GIN,exact_pycountry_name,False
+Guinea-Bissau,GNB,exact_pycountry_name,False
+Guyana,GUY,exact_pycountry_name,False
+Haiti,HTI,exact_pycountry_name,False
+Honduras,HND,exact_pycountry_name,False
+"Hong Kong Special Administrative Region, People's Republic of China",HKG,explicit_reviewed_alias,False
+Hungary,HUN,exact_pycountry_name,False
+Iceland,ISL,exact_pycountry_name,False
+India,IND,exact_pycountry_name,False
+Indonesia,IDN,exact_pycountry_name,False
+"Iran, Islamic Republic of",IRN,exact_pycountry_name,False
+Iraq,IRQ,exact_pycountry_name,False
+Ireland,IRL,exact_pycountry_name,False
+Israel,ISR,exact_pycountry_name,False
+Italy,ITA,exact_pycountry_name,False
+Jamaica,JAM,exact_pycountry_name,False
+Japan,JPN,exact_pycountry_name,False
+Jordan,JOR,exact_pycountry_name,False
+"Kazakhstan, Republic of",KAZ,explicit_reviewed_alias,False
+Kenya,KEN,exact_pycountry_name,False
+Kiribati,KIR,exact_pycountry_name,False
+"Korea, Republic of",KOR,exact_pycountry_name,False
+"Kosovo, Republic of",,pending_WDI_code_check,True
+Kuwait,KWT,exact_pycountry_name,False
+Kyrgyz Republic,KGZ,exact_pycountry_name,False
+Lao People's Democratic Republic,LAO,exact_pycountry_name,False
+"Latvia, Republic of",LVA,explicit_reviewed_alias,False
+Lebanon,LBN,exact_pycountry_name,False
+"Lesotho, Kingdom of",LSO,explicit_reviewed_alias,False
+Liberia,LBR,exact_pycountry_name,False
+Libya,LBY,exact_pycountry_name,False
+"Liechtenstein, Principality of",LIE,explicit_reviewed_alias,False
+"Lithuania, Republic of",LTU,explicit_reviewed_alias,False
+Luxembourg,LUX,exact_pycountry_name,False
+"Macao Special Administrative Region, People's Republic of China",MAC,explicit_reviewed_alias,False
+"Madagascar, Republic of",MDG,explicit_reviewed_alias,False
+Malawi,MWI,exact_pycountry_name,False
+Malaysia,MYS,exact_pycountry_name,False
+Maldives,MDV,exact_pycountry_name,False
+Mali,MLI,exact_pycountry_name,False
+Malta,MLT,exact_pycountry_name,False
+"Marshall Islands, Republic of the",MHL,explicit_reviewed_alias,False
+"Mauritania, Islamic Republic of",MRT,explicit_reviewed_alias,False
+Mauritius,MUS,exact_pycountry_name,False
+Mexico,MEX,exact_pycountry_name,False
+"Micronesia, Federated States of",FSM,exact_pycountry_name,False
+"Moldova, Republic of",MDA,exact_pycountry_name,False
+Monaco,MCO,exact_pycountry_name,False
+Mongolia,MNG,exact_pycountry_name,False
+Montenegro,MNE,exact_pycountry_name,False
+"Montserrat, United Kingdom-British Overseas Territory",MSR,explicit_reviewed_alias,False
+Morocco,MAR,exact_pycountry_name,False
+"Mozambique, Republic of",MOZ,explicit_reviewed_alias,False
+Myanmar,MMR,exact_pycountry_name,False
+Namibia,NAM,exact_pycountry_name,False
+"Naoero, Republic of",NRU,explicit_reviewed_alias,False
+Nepal,NPL,exact_pycountry_name,False
+"Netherlands, The",NLD,explicit_reviewed_alias,False
+New Zealand,NZL,exact_pycountry_name,False
+Nicaragua,NIC,exact_pycountry_name,False
+Niger,NER,exact_pycountry_name,False
+Nigeria,NGA,exact_pycountry_name,False
+"North Macedonia, Republic of",MKD,explicit_reviewed_alias,False
+Norway,NOR,exact_pycountry_name,False
+Oman,OMN,exact_pycountry_name,False
+Pakistan,PAK,exact_pycountry_name,False
+"Palau, Republic of",PLW,explicit_reviewed_alias,False
+Panama,PAN,exact_pycountry_name,False
+Papua New Guinea,PNG,exact_pycountry_name,False
+Paraguay,PRY,exact_pycountry_name,False
+Peru,PER,exact_pycountry_name,False
+Philippines,PHL,exact_pycountry_name,False
+"Poland, Republic of",POL,explicit_reviewed_alias,False
+Portugal,PRT,exact_pycountry_name,False
+Qatar,QAT,exact_pycountry_name,False
+Romania,ROU,exact_pycountry_name,False
+Russian Federation,RUS,exact_pycountry_name,False
+Rwanda,RWA,exact_pycountry_name,False
+Samoa,WSM,exact_pycountry_name,False
+"San Marino, Republic of",SMR,explicit_reviewed_alias,False
+Saudi Arabia,SAU,exact_pycountry_name,False
+Senegal,SEN,exact_pycountry_name,False
+"Serbia, Republic of",SRB,explicit_reviewed_alias,False
+Seychelles,SYC,exact_pycountry_name,False
+Sierra Leone,SLE,exact_pycountry_name,False
+Singapore,SGP,exact_pycountry_name,False
+Slovak Republic,SVK,exact_pycountry_name,False
+"Slovenia, Republic of",SVN,explicit_reviewed_alias,False
+Solomon Islands,SLB,exact_pycountry_name,False
+South Africa,ZAF,exact_pycountry_name,False
+"South Sudan, Republic of",SSD,explicit_reviewed_alias,False
+Spain,ESP,exact_pycountry_name,False
+Sri Lanka,LKA,exact_pycountry_name,False
+St. Kitts and Nevis,KNA,explicit_reviewed_alias,False
+St. Lucia,LCA,explicit_reviewed_alias,False
+St. Vincent and the Grenadines,VCT,explicit_reviewed_alias,False
+Sudan,SDN,exact_pycountry_name,False
+Suriname,SUR,exact_pycountry_name,False
+Sweden,SWE,exact_pycountry_name,False
+Switzerland,CHE,exact_pycountry_name,False
+Syrian Arab Republic,SYR,exact_pycountry_name,False
+"São Tomé and Príncipe, Democratic Republic of",STP,explicit_reviewed_alias,False
+"Tajikistan, Republic of",TJK,explicit_reviewed_alias,False
+"Tanzania, United Republic of",TZA,exact_pycountry_name,False
+Thailand,THA,exact_pycountry_name,False
+"Timor-Leste, Democratic Republic of",TLS,explicit_reviewed_alias,False
+Togo,TGO,exact_pycountry_name,False
+Tonga,TON,exact_pycountry_name,False
+Trinidad and Tobago,TTO,exact_pycountry_name,False
+Tunisia,TUN,exact_pycountry_name,False
+"Türkiye, Republic of",TUR,explicit_reviewed_alias,False
+Uganda,UGA,exact_pycountry_name,False
+Ukraine,UKR,exact_pycountry_name,False
+United Arab Emirates,ARE,exact_pycountry_name,False
+United Kingdom,GBR,exact_pycountry_name,False
+United States,USA,exact_pycountry_name,False
+Uruguay,URY,exact_pycountry_name,False
+"Uzbekistan, Republic of",UZB,explicit_reviewed_alias,False
+Vanuatu,VUT,exact_pycountry_name,False
+"Venezuela, República Bolivariana de",VEN,explicit_reviewed_alias,False
+Vietnam,VNM,exact_pycountry_name,False
+West Bank and Gaza,PSE,explicit_alias,False
+"Yemen, Republic of",YEM,explicit_reviewed_alias,False
+Zambia,ZMB,exact_pycountry_name,False
+Zimbabwe,ZWE,exact_pycountry_name,False

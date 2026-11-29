@@ -1,0 +1,372 @@
+{
+  "generatedAt": "2026-11-29T14:57:43.635Z",
+  "browser": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "braveApiAvailable": true,
+    "isBrave": true,
+    "browserVersion": "158.0.8127.92"
+  },
+  "appUrl": "http://localhost:3000",
+  "routes": [
+    [
+      "overview",
+      "/",
+      "Sustainable inclusion, in context."
+    ],
+    [
+      "individual",
+      "/individual",
+      "Explore an inclusion profile"
+    ],
+    [
+      "countries",
+      "/countries",
+      "Compare country context"
+    ],
+    [
+      "business",
+      "/business",
+      "Business context from surveys"
+    ],
+    [
+      "scoring",
+      "/scoring",
+      "Make the formula transparent"
+    ],
+    [
+      "models",
+      "/models",
+      "Four exploratory baselines"
+    ],
+    [
+      "data",
+      "/data",
+      "Source quality and coverage"
+    ],
+    [
+      "about",
+      "/about",
+      "Making inclusion measurable, explainable, and sustainable."
+    ]
+  ],
+  "results": [
+    {
+      "name": "Route loads directly and renders (/)",
+      "status": "PASS",
+      "detail": "HTTP 200, page heading rendered, screenshot capture skipped; prior Brave evidence retained, direct refresh succeeded"
+    },
+    {
+      "name": "Route loads directly and renders (/individual)",
+      "status": "PASS",
+      "detail": "HTTP 200, page heading rendered, screenshot capture skipped; prior Brave evidence retained, direct refresh succeeded"
+    },
+    {
+      "name": "Route loads directly and renders (/countries)",
+      "status": "PASS",
+      "detail": "HTTP 200, page heading rendered, screenshot capture skipped; prior Brave evidence retained, direct refresh succeeded"
+    },
+    {
+      "name": "Route loads directly and renders (/business)",
+      "status": "PASS",
+      "detail": "HTTP 200, page heading rendered, screenshot capture skipped; prior Brave evidence retained, direct refresh succeeded"
+    },
+    {
+      "name": "Route loads directly and renders (/scoring)",
+      "status": "PASS",
+      "detail": "HTTP 200, page heading rendered, screenshot capture skipped; prior Brave evidence retained, direct refresh succeeded"
+    },
+    {
+      "name": "Route loads directly and renders (/models)",
+      "status": "PASS",
+      "detail": "HTTP 200, page heading rendered, screenshot capture skipped; prior Brave evidence retained, direct refresh succeeded"
+    },
+    {
+      "name": "Route loads directly and renders (/data)",
+      "status": "PASS",
+      "detail": "HTTP 200, page heading rendered, screenshot capture skipped; prior Brave evidence retained, direct refresh succeeded"
+    },
+    {
+      "name": "Route loads directly and renders (/about)",
+      "status": "PASS",
+      "detail": "HTTP 200, page heading rendered, screenshot capture skipped; prior Brave evidence retained, direct refresh succeeded"
+    },
+    {
+      "name": "Global navigation links and browser back/forward",
+      "status": "PASS",
+      "detail": "Visited 7 primary/sidebar links and exercised back/forward"
+    },
+    {
+      "name": "Overview live metrics, model cards, and context export",
+      "status": "PASS",
+      "detail": "Dashboard rendered and download started: country-context.csv"
+    },
+    {
+      "name": "Individual assessment, invalid input, result labels, and JSON download",
+      "status": "PASS",
+      "detail": "Four targets rendered; age boundary rejected; JSON downloaded (sii-individual-assessment.json)"
+    },
+    {
+      "name": "Country search, detail selection, compare, and CSV exports",
+      "status": "PASS",
+      "detail": "India detail and India/Kenya comparison rendered; both exports saved (sii-country-comparison.csv, country-context.csv)"
+    },
+    {
+      "name": "Country empty search state and five-selection control",
+      "status": "PASS",
+      "detail": "Literal unmatched query shows explicit empty state"
+    },
+    {
+      "name": "Business survey filters, aggregate context, and empty state",
+      "status": "PASS",
+      "detail": "Country/year filters return aggregate rows then a clear empty state"
+    },
+    {
+      "name": "Individual and business SIS boundaries, validation, and explanations",
+      "status": "PASS",
+      "detail": "Individual/biz boundaries match formula; empty input rejected; scenario disclaimer visible"
+    },
+    {
+      "name": "Model governance data and metrics export",
+      "status": "PASS",
+      "detail": "Four models and disclosed governance boundaries rendered; model-performance.csv saved"
+    },
+    {
+      "name": "Data catalogue, coverage, and quality/source exports",
+      "status": "PASS",
+      "detail": "Source/vintage information rendered; downloads saved (data-quality.csv, source-inventory.csv)"
+    },
+    {
+      "name": "Methodology page internal links and dead-link regression",
+      "status": "PASS",
+      "detail": "Methodology and safeguards rendered; broken document URL removed"
+    },
+    {
+      "name": "Responsive overflow (overview, 1280x800)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (countries, 1280x800)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (individual, 1280x800)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (scoring, 1280x800)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (overview, 768x1024)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (countries, 768x1024)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (individual, 768x1024)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (scoring, 768x1024)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (overview, 390x844)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (countries, 390x844)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (individual, 390x844)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    },
+    {
+      "name": "Responsive overflow (scoring, 390x844)",
+      "status": "PASS",
+      "detail": "No page-level horizontal overflow"
+    }
+  ],
+  "consoleErrors": [],
+  "expectedSimulatedConsoleErrors": [
+    {
+      "url": "http://localhost:3000/individual",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    }
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "expectedSimulatedFailures": [
+    {
+      "url": "http://localhost:8000/api/v1/predictions/individual",
+      "error": "net::ERR_FAILED"
+    }
+  ],
+  "navigationAborts": [
+    {
+      "url": "http://localhost:3000/scoring?_rsc=5CB68i4pnAekjehf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/models?_rsc=5CB68i4pnAekjehf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/data?_rsc=5CB68i4pnAekjehf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/about?_rsc=5CB68i4pnAekjehf",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:8000/api/v1/dashboard/summary",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:8000/api/v1/models",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:8000/api/v1/dashboard/trends",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/scoring?_rsc=1ecGCv3Hyk646U9t",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/models?_rsc=1ecGCv3Hyk646U9t",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/data?_rsc=1ecGCv3Hyk646U9t",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/about?_rsc=1ecGCv3Hyk646U9t",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/scoring?_rsc=rWPI48G8kG2iJ9dR",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/models?_rsc=rWPI48G8kG2iJ9dR",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/data?_rsc=rWPI48G8kG2iJ9dR",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/about?_rsc=rWPI48G8kG2iJ9dR",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/countries?_rsc=YnCJvaO-RNvaeucY",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/business?_rsc=YnCJvaO-RNvaeucY",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/scoring?_rsc=YnCJvaO-RNvaeucY",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/models?_rsc=YnCJvaO-RNvaeucY",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/models?_rsc=3ZAVkzOCKh3tQEEZ",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/data?_rsc=3ZAVkzOCKh3tQEEZ",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/about?_rsc=3ZAVkzOCKh3tQEEZ",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:8000/api/v1/models",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/?_rsc=B9UpWgrIDZzk-hNr",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/scoring?_rsc=LT82DrB_YIH5rZvL",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/models?_rsc=LT82DrB_YIH5rZvL",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/data?_rsc=LT82DrB_YIH5rZvL",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/about?_rsc=LT82DrB_YIH5rZvL",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:8000/api/v1/data/sources",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:8000/api/v1/data/quality",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:8000/api/v1/data/quality",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/scoring?_rsc=YprCboHYxRxED5cn",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/models?_rsc=YprCboHYxRxED5cn",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://localhost:3000/data?_rsc=YprCboHYxRxED5cn",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "unexpectedResponses": [],
+  "finalState": {
+    "url": "http://localhost:3000/",
+    "title": "SII | Sustainable Inclusion Intelligence",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "document": {
+      "width": 1425,
+      "height": 1059
+    }
+  },
+  "screenshotCaptureSkippedThisRun": true,
+  "note": "Actual headed Brave was started separately with a temporary user data directory and controlled over CDP. Browser remains independently running after this script exits."
+}

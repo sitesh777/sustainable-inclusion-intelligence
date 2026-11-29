@@ -1,0 +1,54 @@
+variable,meaning,source,type,level,notes
+iso3,ISO 3166-1 alpha-3 country code,WDI / all country datasets,Categorical,Country,Join key for country-level data; standardize all source codes before merges
+country_name,Country or economy name,All sources,Categorical,Country,Keep original source label plus canonical ISO3 mapping
+survey_year,Survey reference or fieldwork year,Global Findex / Enterprise Surveys / FAS,Year,Survey / country-year,Do not infer annual values for non-annual surveys
+survey_weight,Final individual survey weight,Global Findex,Numeric,Individual,Use the exact weight documented in the relevant microdata release; verify variable name in codebook before analysis
+has_account,Formal account ownership indicator,Global Findex,Binary,Individual,Define consistently with the release questionnaire; 2025 release includes financial institution and mobile money account concepts
+formal_savings,Saved using a formal financial institution in reference period,Global Findex,Binary,Individual,Construct from formal-institution savings item; do not use overall/informal savings as the target
+formal_borrowing,Borrowed from a formal financial institution in reference period,Global Findex,Binary,Individual,Construct from formal-institution borrowing item; exclude family/friends and informal groups
+uses_digital_payment,Made or received a qualifying digital payment in reference period,Global Findex,Binary,Individual,Construct from questionnaire/codebook items; document the exact qualifying channels and reference period
+age,Respondent age,Global Findex,Numeric,Individual,Retain missing/unknown codes as missing, not as age values
+female,Respondent gender indicator,Global Findex,Binary,Individual,Use only for subgroup auditing or permitted features after fairness design review
+education,Highest education category,Global Findex,Categorical,Individual,Use release-specific labels and category mapping
+income_quintile,Within-economy household income quintile,Global Findex,Ordinal,Individual,Relative within-country quintile; not a cross-country absolute income measure
+employment_status,Respondent labor force/employment status,Global Findex,Categorical,Individual,Map from release-specific questionnaire variable
+rural_urban,Respondent residence classification,Global Findex,Categorical,Individual,May be called urbanicity / rural-urban in source; harmonize cautiously
+mobile_ownership,Respondent has own mobile phone,Global Findex,Binary,Individual,Use only if the exact variable exists in the release
+internet_access,Respondent internet usage/access indicator,Global Findex,Binary,Individual,Confirm reference period and definition in codebook
+wbes_weight,Firm sampling weight,World Bank Enterprise Surveys,Numeric,Business,Use the weight field specified by the relevant survey wave; often published as w_median / wmedian depending on file format
+has_formal_credit,Has a loan or line of credit from a formal financial institution,World Bank Enterprise Surveys,Binary,Business,Task B target; confirm source question, skip patterns, and wave coding before harmonization
+firm_size,Employment-based firm size category,World Bank Enterprise Surveys,Categorical,Business,Standard categories commonly small/medium/large; use survey design categories
+firm_age,Years since establishment start,World Bank Enterprise Surveys,Numeric,Business,Check date/year questions and implausible values
+sector,Main business activity / industry,World Bank Enterprise Surveys,Categorical,Business,Reconcile ISIC versions where necessary
+female_ownership,Any or share of female ownership,World Bank Enterprise Surveys,Binary / Numeric,Business,Preserve distinction between any female owner and ownership share
+exporter_status,Exports as share of sales or exporter classification,World Bank Enterprise Surveys,Binary / Numeric,Business,Define a consistent threshold only after reviewing questionnaire
+formal_bookkeeping,Formal accounts / financial statements maintained,World Bank Enterprise Surveys,Binary,Business,Source variable varies by wave
+external_audit,Financial statements externally audited,World Bank Enterprise Surveys,Binary,Business,Source variable varies by wave
+energy_efficiency_practice,Reported energy efficiency measure or practice,World Bank Enterprise Surveys,Binary / Ordinal,Business,Environmental proxy component; only score when question is observed and comparable
+backup_generator_use,Use/ownership of generator for electricity,World Bank Enterprise Surveys,Binary,Business,Reverse direction only when a variable genuinely measures dependence; ownership is an imperfect proxy
+water_saving_or_recycling,Reported water-saving or recycling practice,World Bank Enterprise Surveys,Binary,Business,Question availability must be checked by wave and country
+waste_management,Reported waste treatment / management practice,World Bank Enterprise Surveys,Binary / Ordinal,Business,Do not treat missing question as negative practice
+environmental_certification,Recognized environmental certificate / management system,World Bank Enterprise Surveys,Binary,Business,Self-reported certificate is not an external audit
+renewable_energy_use,Reported renewable energy use,World Bank Enterprise Surveys,Binary / Numeric,Business,Use only if explicitly measured; do not substitute country renewable share
+resource_efficiency_score,Weighted 0-100 proxy assembled from observed business practices,Derived from Enterprise Surveys,Numeric,Business,Document component coverage and weights; missing components are not automatically zero
+high_resource_efficiency,Resource efficiency score above chosen threshold,Derived from Enterprise Surveys,Binary,Business,Project convention only; not an official environmental label; avoid training on its own components
+credit_access_rate,Share of adults or firms using relevant formal credit measure,Global Findex / WBES aggregate,Binary-derived / Numeric,Country-year,Keep individual and firm credit concepts separate
+bank_branches_per_100k_adults,Commercial bank branches per 100000 adults,IMF FAS,Numeric,Country-year,Confirm provider coverage and denominator in FAS metadata
+atms_per_100k_adults,ATMs per 100000 adults,IMF FAS,Numeric,Country-year,Confirm provider coverage and denominator in FAS metadata
+private_credit_pct_gdp,Domestic credit to private sector as percent of GDP,IMF FAS or WDI,Numeric,Country-year,Specify selected series and institution coverage
+financial_inclusion_index,Composite country-level financial inclusion index,Derived from Findex and IMF FAS,Numeric,Country-year,Normalize only comparable metrics; document weights and source reference years
+renewable_energy_pct_final_consumption,Renewable energy consumption as percent of total final energy consumption,WDI EG.FEC.RNEW.ZS,Numeric,Country-year,Official WDI indicator; higher generally indicates a larger renewable share
+co2e_emissions_ex_lulucf_t_per_capita,CO2 emissions excluding LULUCF per capita (t CO2e/capita),WDI EN.GHG.CO2.PC.CE.AR5,Numeric,Country-year,Current WDI series; excludes land use, land-use change and forestry; not equivalent to carbon intensity of GDP
+energy_intensity_mj_per_2021_ppp_gdp,Energy intensity level of primary energy (MJ per $2021 PPP GDP),WDI EG.EGY.PRIM.PP.KD,Numeric,Country-year,Check series metadata and unit before interpreting direction
+internet_users_pct_population,Individuals using the Internet as percent of population,WDI IT.NET.USER.ZS,Numeric,Country-year,Connectivity context; not a direct measure of individual digital skills
+mobile_subscriptions_per_100_people,Mobile cellular subscriptions per 100 people,WDI IT.CEL.SETS.P2,Numeric,Country-year,Subscriptions may exceed population and are not equivalent to unique mobile ownership
+urban_population_pct,Urban population as percent of total population,WDI SP.URB.TOTL.IN.ZS,Numeric,Country-year,Country-level context only
+rural_population_pct,Rural population as percent of total population,WDI SP.RUR.TOTL.ZS,Numeric,Country-year,Country-level context only
+adult_literacy_rate_pct,Adult literacy rate as percent of people age 15 and above,WDI SE.ADT.LITR.ZS,Numeric,Country-year,Often sparse / irregular; report coverage
+GDP_per_capita_current_USD,GDP per capita in current US dollars,WDI NY.GDP.PCAP.CD,Numeric,Country-year,Nominal exchange-rate and price effects apply
+EPI_score,Yale Environmental Performance Index score,Yale EPI,Numeric,Country snapshot / release,Do not stitch release scores into a time series; 2026 EPI licence is non-commercial
+ND_GAIN_score,ND-GAIN Country Index score,Notre Dame ND-GAIN,Numeric,Country-year,Dataset includes time coverage; record data vintage and variable definition
+ND_GAIN_readiness,ND-GAIN readiness score,Notre Dame ND-GAIN,Numeric,Country-year,Country context; not a business-level sustainability measure
+ND_GAIN_vulnerability,ND-GAIN vulnerability score,Notre Dame ND-GAIN,Numeric,Country-year,Country context; interpret direction according to source methodology
+SIS_person,Individual inclusion-priority score using predicted account-access probability and country green context,Derived,Numeric,Individual,Not an environmental rating of a person and not a credit score
+SIS_business,Business inclusion-sustainability opportunity score,Derived,Numeric,Business,Combines formal-credit access probability, business resource-efficiency proxy, and country context; not loan eligibility

@@ -1,0 +1,13 @@
+required_file,exists,size_bytes
+data/raw/global_findex/extracted/findex_microdata_2025_labelled_update112425.csv,True,50424392
+data/raw/global_findex/2021/extracted/WLD_2021_FINDEX_v03_M.csv,True,40318176
+data/raw/enterprise_surveys/aggregate/indicators_long_view_November_11_2024.csv,True,88976891
+data/raw/enterprise_surveys/documentation/Indicator and Topic Names (1).xls,True,156182
+data/raw/wdi/wdi_country_year_2010_2024.csv,True,367591
+data/raw/imf_fas/dataset_2026-11-29T10_28_11.429459231Z_DEFAULT_INTEGRATION_IMF.STA_FAS_9.0.0.csv,True,11457500
+data/processed/imf_fas/imf_fas_sii_country_year_2010_2024.csv,True,421124
+data/raw/environmental_indices/epi/EPI_2026_Scores_Trends_Ranks.xlsx,True,460464
+data/processed/environmental_indices/epi_2026_country_scores.csv,True,64151
+data/raw/environmental_indices/nd_gain/NDGAIN_CountryIndex_2026.zip,True,4910250
+data/processed/environmental_indices/ndgain_country_year_1995_2024.csv,True,420947
+data/processed/environmental_indices/ndgain_country_year_2010_2024.csv,True,224856
