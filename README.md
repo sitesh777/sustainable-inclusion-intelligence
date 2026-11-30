@@ -4,6 +4,12 @@
 https://sustainable-inclusion-intelligence-three.vercel.app/
 
 
+## Demo Video
+
+🎥 **Watch the demo:** [Demo Video](https://screenapp.io/app/share/TbrxsubUAEvINKTPEiLZJPxk)
+
+> A quick walkthrough showing the main features and how to use the app.
+
 # Sustainable Inclusion Intelligence
 
 **Making financial inclusion measurable, explainable, and sustainable.**
