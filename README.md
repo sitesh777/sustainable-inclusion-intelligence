@@ -1,3 +1,9 @@
+## 🚀 Live Demo
+
+**Deployed Website:**  
+https://sustainable-inclusion-intelligence-three.vercel.app/
+
+
 # Sustainable Inclusion Intelligence
 
 **Making financial inclusion measurable, explainable, and sustainable.**
