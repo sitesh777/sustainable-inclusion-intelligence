@@ -1,7 +1,6 @@
 """B2 / C2 / C4 - per-request driver explanations reconcile exactly with the model."""
 from __future__ import annotations
 
-import hashlib
 from pathlib import Path
 
 import pytest
@@ -16,6 +15,8 @@ from backend.app.main import (
 )
 from src.explain.drivers import ASSOCIATION_NOTE, explain_row
 from src.models.findex_common import DRIVER_LABELS, TARGETS
+from src.models.findex_common import sha256_file
+from src.runtime_integrity import sha256_runtime_asset
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -30,12 +31,12 @@ PROFILES = [
 def test_explanation_reference_is_hash_pinned_to_the_artifacts():
     assert EXPLANATION_REFERENCE_PATH.is_file()
     assert EXPLANATION_REFERENCE_HASH_PATH.is_file()
-    digest = hashlib.sha256(EXPLANATION_REFERENCE_PATH.read_bytes()).hexdigest()
+    digest = sha256_runtime_asset(EXPLANATION_REFERENCE_PATH)
     assert digest == EXPLANATION_REFERENCE_HASH_PATH.read_text(encoding="utf-8").strip()
     reference = explanation_reference()
     for target, record in reference["targets"].items():
         artifact = ROOT / "models" / "findex" / record["artifact"]
-        assert hashlib.sha256(artifact.read_bytes()).hexdigest() == record["artifact_sha256"], target
+        assert sha256_file(artifact) == record["artifact_sha256"], target
         assert len(record["feature_names"]) == len(record["weighted_mean"]) == len(record["coefficients"])
 
 

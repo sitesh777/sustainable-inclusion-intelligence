@@ -1,7 +1,6 @@
 """A2 / A5 / A6 / A7 regression tests for the modelling and metadata contract."""
 from __future__ import annotations
 
-import hashlib
 import json
 from pathlib import Path
 
@@ -17,7 +16,9 @@ from src.models.findex_common import (
     balanced_sample_weights,
     best_threshold,
     load_findex_frame,
+    sha256_file,
 )
+from src.runtime_integrity import sha256_runtime_asset
 from src.scoring.sustainability_proxy import SUSTAINABILITY_PROXY
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,13 +28,13 @@ REPORT = ROOT / "reports" / "model_comparison.md"
 def test_model_metadata_is_hash_pinned():
     assert METRICS_PATH.is_file(), "model_metrics.json must be generated, not hand-written"
     assert METRICS_HASH_PATH.is_file()
-    digest = hashlib.sha256(METRICS_PATH.read_bytes()).hexdigest()
+    digest = sha256_runtime_asset(METRICS_PATH)
     assert digest == METRICS_HASH_PATH.read_text(encoding="utf-8").strip()
     metadata = model_metadata()
     for target, record in metadata["models"].items():
         artifact = ROOT / "models" / "findex" / record["artifact"]
         assert artifact.is_file()
-        assert hashlib.sha256(artifact.read_bytes()).hexdigest() == record["artifact_sha256"], target
+        assert sha256_file(artifact) == record["artifact_sha256"], target
 
 
 def test_api_model_metrics_come_from_the_metadata_file():

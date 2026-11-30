@@ -32,6 +32,7 @@ from src.models.findex_common import (
     sha256_file,
     target_arrays,
 )
+from src.runtime_integrity import sha256_runtime_asset, write_utf8_lf
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA_PATH = ROOT / "data/raw/global_findex/extracted/findex_microdata_2025_labelled_update112425.csv"
@@ -104,11 +105,11 @@ def build() -> dict:
     }
     text = json.dumps(payload, indent=2)
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
-    (MODEL_DIR / "explanation_reference.json").write_text(text, encoding="utf-8")
+    write_utf8_lf(MODEL_DIR / "explanation_reference.json", text)
     ASSET_ROOT.mkdir(parents=True, exist_ok=True)
     asset_path = ASSET_ROOT / "explanation_reference.json"
-    asset_path.write_text(text, encoding="utf-8")
-    (ASSET_ROOT / "explanation_reference.sha256").write_text(sha256_file(asset_path) + "\n", encoding="utf-8")
+    write_utf8_lf(asset_path, text)
+    write_utf8_lf(ASSET_ROOT / "explanation_reference.sha256", sha256_runtime_asset(asset_path) + "\n")
     print(f"Wrote {asset_path} ({len(text):,} bytes)")
     return payload
 

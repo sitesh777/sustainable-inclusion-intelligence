@@ -49,6 +49,7 @@ from src.models.findex_common import (
     sha256_file,
     target_arrays,
 )
+from src.runtime_integrity import sha256_runtime_asset, write_utf8_lf
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA_PATH = ROOT / "data/raw/global_findex/extracted/findex_microdata_2025_labelled_update112425.csv"
@@ -546,9 +547,9 @@ def main() -> None:
     payload = json.dumps(metadata, indent=2)
     ASSET_ROOT.mkdir(parents=True, exist_ok=True)
     metrics_path = ASSET_ROOT / "model_metrics.json"
-    metrics_path.write_text(payload, encoding="utf-8")
-    (ASSET_ROOT / "model_metrics.sha256").write_text(sha256_file(metrics_path) + "\n", encoding="utf-8")
-    (MODEL_DIR / "model_metrics.json").write_text(payload, encoding="utf-8")
+    write_utf8_lf(metrics_path, payload)
+    write_utf8_lf(ASSET_ROOT / "model_metrics.sha256", sha256_runtime_asset(metrics_path) + "\n")
+    write_utf8_lf(MODEL_DIR / "model_metrics.json", payload)
     print(f"\nWrote {metrics_path} ({len(payload):,} bytes) and reports/model_comparison.md")
 
 

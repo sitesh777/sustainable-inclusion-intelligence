@@ -4,6 +4,7 @@ COPY backend/requirements.txt ./backend/requirements.txt
 RUN pip install --no-cache-dir -r backend/requirements.txt
 COPY backend ./backend
 COPY src/__init__.py ./src/__init__.py
+COPY src/runtime_integrity.py ./src/runtime_integrity.py
 COPY src/index ./src/index
 COPY src/explain ./src/explain
 COPY src/scoring ./src/scoring
