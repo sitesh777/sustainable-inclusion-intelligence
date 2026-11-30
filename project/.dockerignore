@@ -8,7 +8,5 @@ data/raw
 data/processed
 models
 notebooks
-reports
-frontend
 *.log
 .env*
