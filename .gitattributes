@@ -1,0 +1,4 @@
+/project/backend/assets/*.json text eol=lf
+/project/backend/assets/*.sha256 text eol=lf
+/project/backend/assets/*.csv text eol=lf
+/project/backend/assets/**/*.csv text eol=lf

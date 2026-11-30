@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import logging
 import json
-import hashlib
 import os
 import re
 import time
@@ -29,6 +28,8 @@ from src.index.country_index import COVERAGE_COLUMN, SCORE_COLUMN, compute_index
 from src.index.country_frame import country_frame
 from src.scoring.sii_score import business_sis, individual_sis
 from src.scoring.sustainability_proxy import SUSTAINABILITY_PROXY
+from src.runtime_integrity import sha256_runtime_asset
+from src.models.findex_common import sha256_file
 
 ROOT = Path(__file__).resolve().parents[2]
 ASSET_ROOT = ROOT / "backend" / "assets"
@@ -107,7 +108,7 @@ def model_metadata() -> dict[str, Any]:
             "`python -m src.models.train_findex_baselines --seed 42`."
         )
     expected = METRICS_HASH_PATH.read_text(encoding="utf-8").strip()
-    actual = hashlib.sha256(METRICS_PATH.read_bytes()).hexdigest()
+    actual = sha256_runtime_asset(METRICS_PATH)
     if actual != expected:
         raise RuntimeError(
             f"Model metadata integrity check failed: {METRICS_PATH.name} hashes to {actual}, "
@@ -124,7 +125,7 @@ def model_metadata() -> dict[str, Any]:
         artifact = MODEL_DIR / record["artifact"]
         if not artifact.is_file():
             raise FileNotFoundError(f"Model metadata references a missing artifact: {record['artifact']}")
-        if hashlib.sha256(artifact.read_bytes()).hexdigest() != record["artifact_sha256"]:
+        if sha256_file(artifact) != record["artifact_sha256"]:
             raise RuntimeError(
                 f"Model artifact hash mismatch for {target}: {record['artifact']} does not match model_metrics.json."
             )
@@ -147,7 +148,7 @@ def explanation_reference() -> dict[str, Any]:
             "`python -m src.models.build_explanation_reference`."
         )
     expected = EXPLANATION_REFERENCE_HASH_PATH.read_text(encoding="utf-8").strip()
-    actual = hashlib.sha256(EXPLANATION_REFERENCE_PATH.read_bytes()).hexdigest()
+    actual = sha256_runtime_asset(EXPLANATION_REFERENCE_PATH)
     if actual != expected:
         raise RuntimeError(
             f"Explanation reference integrity check failed: {EXPLANATION_REFERENCE_PATH.name} hashes to "
@@ -194,7 +195,7 @@ def verify_runtime_manifest() -> dict[str, Any]:
             raise ValueError("Runtime asset manifest contains an invalid path")
         expected = asset.get("sha256")
         if expected:
-            digest = hashlib.sha256(path.read_bytes()).hexdigest()
+            digest = sha256_runtime_asset(path)
             if digest != expected:
                 raise ValueError(f"Runtime asset hash mismatch: {relative.name}")
             verified += 1

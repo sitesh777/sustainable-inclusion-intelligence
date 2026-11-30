@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T07:42:58.495728+00:00",
+  "generated_at_utc": "2026-11-29T16:59:47.592235+00:00",
   "assets": [
     {
       "path": "models/findex/has_account_logistic_baseline.joblib",
@@ -28,45 +28,45 @@
     {
       "path": "data/processed/environmental_indices/epi_2026_country_scores.csv",
       "source": "data/processed/environmental_indices/epi_2026_country_scores.csv",
-      "bytes": 64151,
-      "sha256": "9285e0193987c2fe64f52080447e3fe227c3aa656e9210c30c750c043a2b923e"
+      "bytes": 63973,
+      "sha256": "1cb32c9d67aa3e9ee1f4b1a37c0070b7ece1ecfae9091cf437f79afde2ef21b8"
     },
     {
       "path": "data/processed/environmental_indices/ndgain_country_year_2010_2024.csv",
       "source": "data/processed/environmental_indices/ndgain_country_year_2010_2024.csv",
-      "bytes": 224856,
-      "sha256": "390d0a139b76d60a555d456ca82f57f194046a8a42a05540668ed1e4e99d5cc4"
+      "bytes": 221975,
+      "sha256": "bec16be1df3fc98146d3ffe64961ff232909d770bf89a6fea5dd3b54d35a64fa"
     },
     {
       "path": "data/processed/imf_fas/imf_fas_sii_country_year_2010_2024.csv",
       "source": "data/processed/imf_fas/imf_fas_sii_country_year_2010_2024.csv",
-      "bytes": 421124,
-      "sha256": "710820824dd9ba69113b8f934efa6eb9bf850d46fa760e56d09a3e881b786c66"
+      "bytes": 418420,
+      "sha256": "18e51de6b9f2658c41392c318da4cd9971638d4eb84dd4a9f3b80bed245b3752"
     },
     {
       "path": "data/processed/global_findex/findex_country_aggregates.csv",
       "source": "data/processed/global_findex/findex_country_aggregates.csv",
-      "bytes": 5411,
-      "sha256": "f244762df6d5155d347405c564ccf0d1d0a9a626e966d0dd348bcc6cf7416b6d"
+      "bytes": 5270,
+      "sha256": "b05820751ea559da460ae677126cb58fed825d3af4f776880e534b173a26997c"
     },
     {
       "path": "model_metrics.json",
       "source": "models/findex/model_metrics.json",
-      "bytes": 17659,
-      "sha256": "80da81a0928c02e27d4079b39330a65fe3e5c66647770b0a2faa70ca30fd097d"
+      "bytes": 17167,
+      "sha256": "43c48692b67b1c9b135147c6437134e2a1e541b5e91a833c08a090accec4c634"
     },
     {
       "path": "explanation_reference.json",
       "source": "models/findex/explanation_reference.json",
-      "bytes": 8851,
-      "sha256": "e6bec9831e592131a3ebf5d6b1899bac89d193e81d1b89777e9862f00c61dc0f"
+      "bytes": 8588,
+      "sha256": "4b553efb15d226f1adb28774ace4753511b202b8b1cd2840eaf8d7d8c36c4c3f"
     },
     {
       "path": "business_aggregate.csv",
       "source": "data/raw/enterprise_surveys/aggregate/indicators_long_view_November_11_2024.csv",
       "rows": 91957,
-      "bytes": 7118904,
-      "sha256": "014bdbec6566f2333018e1eb320e7220def9bf39dad51003e96eacb8e480e39b",
+      "bytes": 7026946,
+      "sha256": "f05985a615951a2c4e6e73c727b4265c12b4b5533d6bfe412fdd67fb5f16535f",
       "aggregation_level": "country-survey aggregate"
     }
   ]
